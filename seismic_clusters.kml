@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
-  <n>Seismic Clusters — 2026-12-25 21:41:05 UTC</n>
+  <n>Seismic Clusters — 2026-12-26 01:48:36 UTC</n>
   <Style id="cluster_USGS">
     <IconStyle><color>ff3333ff</color><scale>1.2</scale>
       <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
@@ -32,26 +32,6 @@
     </IconStyle><LabelStyle><scale>0</scale></LabelStyle></Style>
   <Folder><n>🔴 Clusters</n>
     <Placemark>
-      <n>M1.6 — STRAIT OF GIBRALTAR</n>
-      <description>Network: USGS
-Time: 2026-12-25 00:29:04 UTC
-Magnitude: 1.6  Depth: 18.4 km (very shallow)
-Prev: 8870.5 km | Next: 11.3 km
-Fault: 19km from Unknown (near fault)</description>
-      <styleUrl>#cluster_USGS</styleUrl>
-      <Point><coordinates>-3.2168,36.5261,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.8 — STRAIT OF GIBRALTAR</n>
-      <description>Network: USGS
-Time: 2026-12-25 00:32:49 UTC
-Magnitude: 1.8  Depth: 20.3 km (shallow)
-Prev: 11.3 km | Next: 13326.4 km
-Fault: 24km from Unknown (near fault)</description>
-      <styleUrl>#cluster_USGS</styleUrl>
-      <Point><coordinates>-3.2693,36.4339,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
       <n>M4.5 — 93 km SSW of Atocha, Bolivia</n>
       <description>Network: EMSC
 Time: 2026-12-25 03:29:13 UTC
@@ -63,22 +43,22 @@ Fault: 316km from Chuculay 3 (inter-fault)</description>
     </Placemark>
     <Placemark>
       <n>M4.5 — POTOSI, BOLIVIA</n>
-      <description>Network: USGS
+      <description>Network: MULTI
 Time: 2026-12-25 03:29:13 UTC
 Magnitude: 4.5  Depth: 222.0 km (intermediate) ⚠️ SHALLOWING
 Prev: 20.6 km | Next: 11245.7 km
 Fault: 314km from Chuculay 3 (inter-fault)</description>
-      <styleUrl>#cluster_USGS</styleUrl>
+      <styleUrl>#cluster_MULTI</styleUrl>
       <Point><coordinates>-66.664,-21.4813,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M2.0 — EASTERN TURKEY</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 07:15:14 UTC
 Magnitude: 2.0  Depth: 7.0 km (very shallow) ⚠️ SHALLOWING
 Prev: 8917.8 km | Next: 12.4 km
 Fault: 8km from Unknown (ON FAULT)</description>
-      <styleUrl>#cluster_USGS</styleUrl>
+      <styleUrl>#cluster_EMSC</styleUrl>
       <Point><coordinates>43.6683,39.0565,0</coordinates></Point>
     </Placemark>
     <Placemark>
@@ -93,12 +73,12 @@ Fault: 10km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M5.1 — 173 km ESE of Gizo, Solomon Islands</n>
-      <description>Network: MULTI
+      <description>Network: EMSC
 Time: 2026-12-25 09:16:36 UTC
 Magnitude: 5.1  Depth: 10.0 km (very shallow)
 Prev: 8580.3 km | Next: 10.3 km
 Fault: 31km from Unknown (near fault)</description>
-      <styleUrl>#cluster_MULTI</styleUrl>
+      <styleUrl>#cluster_EMSC</styleUrl>
       <Point><coordinates>158.1527,-8.9773,0</coordinates></Point>
     </Placemark>
     <Placemark>
@@ -113,12 +93,12 @@ Fault: 35km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.4 — SOUTHERN ALASKA</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 09:24:35 UTC
 Magnitude: 2.4  Depth: 162.7 km (intermediate)
 Prev: 8968.7 km | Next: 11.8 km
 Fault: 28km from Unknown (near fault)</description>
-      <styleUrl>#cluster_EMSC</styleUrl>
+      <styleUrl>#cluster_MULTI</styleUrl>
       <Point><coordinates>-153.531,60.1664,0</coordinates></Point>
     </Placemark>
     <Placemark>
@@ -143,12 +123,12 @@ Fault: 46km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.7 — 77 km E of Chiniak, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 14:21:04 UTC
 Magnitude: 2.7  Depth: 12.3 km (very shallow)
 Prev: 12.0 km | Next: 9395.0 km
 Fault: 35km from Unknown (near fault)</description>
-      <styleUrl>#cluster_EMSC</styleUrl>
+      <styleUrl>#cluster_USGS</styleUrl>
       <Point><coordinates>-150.989,57.634,0</coordinates></Point>
     </Placemark>
     <Placemark>
@@ -170,6 +150,26 @@ Prev: 28.4 km | Next: 3240.8 km
 Fault: 24km from Middle America Trench megathrust (near fault)</description>
       <styleUrl>#cluster_EMSC</styleUrl>
       <Point><coordinates>-93.0721,13.9859,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.93 — 4 km SSW of Anderson Springs, CA</n>
+      <description>Network: EMSC
+Time: 2026-12-25 15:26:18 UTC
+Magnitude: 1.93  Depth: 2.1199998855591 km (very shallow)
+Prev: 9330.4 km | Next: 7.8 km
+Fault: 6km from Collayami 2011 CFM (ON FAULT)</description>
+      <styleUrl>#cluster_EMSC</styleUrl>
+      <Point><coordinates>-122.71366882324,38.747165679932,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M0.72 — 3 km NNW of The Geysers, CA</n>
+      <description>Network: USGS
+Time: 2026-12-25 15:36:44 UTC
+Magnitude: 0.72  Depth: 1.3600000143051 km (very shallow)
+Prev: 7.8 km | Next: 4976.9 km
+Fault: 5km from Collayami 2011 CFM (ON FAULT)</description>
+      <styleUrl>#cluster_USGS</styleUrl>
+      <Point><coordinates>-122.77333068848,38.799667358398,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M3.46 — 5 km SW of Alamo, CA</n>
@@ -206,801 +206,16 @@ Fault: 8km from Unknown (ON FAULT)</description>
       <description>Network: EMSC
 Time: 2026-12-25 16:53:01 UTC
 Magnitude: 2.7  Depth: 1.0 km (very shallow) ⚠️ SHALLOWING
-Prev: 13.4 km | Next: 2708.8 km
+Prev: 13.4 km | Next: 2712.8 km
 Fault: 2km from Unknown (ON FAULT)</description>
       <styleUrl>#cluster_EMSC</styleUrl>
       <Point><coordinates>-138.901,59.621,0</coordinates></Point>
     </Placemark>
-    <Placemark>
-      <n>M4.1 — 95 km W of El Aguilar, Argentina</n>
-      <description>Network: USGS
-Time: 2026-12-25 19:23:43 UTC
-Magnitude: 4.1  Depth: 205.525 km (intermediate)
-Prev: 5012.4 km | Next: 27.0 km
-Fault: 203km from Grupo de fallas Medeiros (inter-fault)</description>
-      <styleUrl>#cluster_USGS</styleUrl>
-      <Point><coordinates>-66.614,-23.2388,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M3.8 — JUJUY, ARGENTINA</n>
-      <description>Network: EMSC
-Time: 2026-12-25 19:23:45 UTC
-Magnitude: 3.8  Depth: 220.5 km (intermediate)
-Prev: 27.0 km | Next: 8205.7 km
-Fault: 226km from Grupo de fallas Medeiros (inter-fault)</description>
-      <styleUrl>#cluster_EMSC</styleUrl>
-      <Point><coordinates>-66.86,-23.15,0</coordinates></Point>
-    </Placemark>
   </Folder>
   <Folder><n>⚪ Isolated</n>
     <Placemark>
-      <n>M2.5 — DODECANESE IS.-TURKEY BORDER REG</n>
-      <description>Network: EMSC
-Time: 2026-12-24 21:51:11 UTC
-Magnitude: 2.5  Depth: 6.7 km
-Fault: 16km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>27.3448,36.3128,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.1 — WESTERN TURKEY</n>
-      <description>Network: EMSC
-Time: 2026-12-24 21:56:50 UTC
-Magnitude: 1.1  Depth: 10.1 km
-Fault: 14km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>31.6647,40.8258,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.42 — 16 km NW of Grapevine, CA</n>
-      <description>Network: USGS
-Time: 2026-12-24 22:01:04 UTC
-Magnitude: 1.42  Depth: 8.44 km
-Fault: 4km from Pleito (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-119.06,35.04117,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M2.8 — MEGHALAYA, INDIA REGION</n>
-      <description>Network: EMSC
-Time: 2026-12-24 22:04:41 UTC
-Magnitude: 2.8  Depth: 5.0 km
-Fault: 15km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>90.558,25.012,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.7 — EASTERN TURKEY</n>
-      <description>Network: EMSC
-Time: 2026-12-24 22:04:50 UTC
-Magnitude: 1.7  Depth: 12.2 km
-Fault: 3km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>43.6942,38.9715,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.9 — 16 km WSW of Karluk, Alaska</n>
-      <description>Network: USGS
-Time: 2026-12-24 22:06:13 UTC
-Magnitude: 1.9  Depth: 56.9 km
-Fault: 102km from Unknown (fault zone)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-154.697,57.491,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.3 — EASTERN TURKEY</n>
-      <description>Network: EMSC
-Time: 2026-12-24 22:09:16 UTC
-Magnitude: 1.3  Depth: 9.1 km
-Fault: 27km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>41.4507,39.6303,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.94 — 10 km WNW of The Geysers, CA</n>
-      <description>Network: USGS
-Time: 2026-12-24 22:10:31 UTC
-Magnitude: 1.94  Depth: 2.6500000953674 km
-Fault: 8km from Maacama 2011 CFM (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-122.85066986084,38.821166992188,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.21 — 16 km SW of Maricopa, CA</n>
-      <description>Network: USGS
-Time: 2026-12-24 22:10:43 UTC
-Magnitude: 1.21  Depth: 4.52 km
-Fault: 0km from Morales (East) (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-119.51567,34.94667,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M2.7 — ATACAMA, CHILE</n>
-      <description>Network: EMSC
-Time: 2026-12-24 22:13:37 UTC
-Magnitude: 2.7  Depth: 90.9 km
-Fault: 191km from Unknown (inter-fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-70.15,-28.39,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M3.5 — GUERRERO, MEXICO</n>
-      <description>Network: EMSC
-Time: 2026-12-24 22:15:24 UTC
-Magnitude: 3.5  Depth: 23.8 km
-Fault: 69km from Unknown (fault zone)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-99.695,16.909,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M3.2 — NORTH ATLANTIC OCEAN</n>
-      <description>Network: EMSC
-Time: 2026-12-24 22:18:47 UTC
-Magnitude: 3.2  Depth: 10.0 km
-Fault: 606km from Unknown (inter-fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-13.7398,43.7715,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M2.0 — HAWAII REGION, HAWAII</n>
-      <description>Network: EMSC
-Time: 2026-12-24 22:20:48 UTC
-Magnitude: 2.0  Depth: 2.1 km
-Fault: 39km from Kohala headwall section (Class B) (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-155.723,20.5612,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.6 — CENTRAL TURKEY</n>
-      <description>Network: EMSC
-Time: 2026-12-24 22:27:36 UTC
-Magnitude: 1.6  Depth: 11.7 km
-Fault: 6km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>36.8945,37.3295,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M3.6 — OFF E. COAST OF N. ISLAND, N.Z.</n>
-      <description>Network: EMSC
-Time: 2026-12-24 22:28:14 UTC
-Magnitude: 3.6  Depth: 182.2 km
-Fault: 12km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>178.0589,-35.8822,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.8 — CENTRAL TURKEY</n>
-      <description>Network: EMSC
-Time: 2026-12-24 22:34:24 UTC
-Magnitude: 1.8  Depth: 11.3 km
-Fault: 0km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>37.8083,38.1455,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.7 — SPAIN</n>
-      <description>Network: EMSC
-Time: 2026-12-24 22:42:17 UTC
-Magnitude: 1.7  Depth: 3.3 km
-Fault: 30km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-0.743,40.1423,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M3.5 — OAXACA, MEXICO</n>
-      <description>Network: EMSC
-Time: 2026-12-24 22:43:37 UTC
-Magnitude: 3.5  Depth: 69.8 km
-Fault: 190km from Unknown (inter-fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-96.258,17.066,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M2.0 — 51 km SSE of Nelchina, Alaska</n>
-      <description>Network: USGS
-Time: 2026-12-24 22:44:03 UTC
-Magnitude: 2.0  Depth: 13.3 km
-Fault: 80km from East section (fault zone)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-146.295,61.591,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.2 — EASTERN TURKEY</n>
-      <description>Network: EMSC
-Time: 2026-12-24 22:51:55 UTC
-Magnitude: 1.2  Depth: 13.8 km
-Fault: 2km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>43.6783,38.966,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.33 — 7 km E of Cabazon, CA</n>
-      <description>Network: USGS
-Time: 2026-12-24 22:53:02 UTC
-Magnitude: 1.33  Depth: 13.45 km
-Fault: 3km from San Andreas (San Gorgonio Pass-Garnet HIll) (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-116.71117,33.91367,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M3.9 — OFFSHORE COQUIMBO, CHILE</n>
-      <description>Network: EMSC
-Time: 2026-12-24 22:53:21 UTC
-Magnitude: 3.9  Depth: 23.8 km
-Fault: 68km from Unknown (fault zone)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-71.77,-31.62,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M2.8 — NEAR COAST OF NICARAGUA</n>
-      <description>Network: EMSC
-Time: 2026-12-24 22:54:58 UTC
-Magnitude: 2.8  Depth: 60.0 km
-Fault: 61km from Marabios Fault (fault zone)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-87.163,12.157,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.1 — EASTERN TURKEY</n>
-      <description>Network: EMSC
-Time: 2026-12-24 22:57:51 UTC
-Magnitude: 1.1  Depth: 16.7 km
-Fault: 0km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>43.6868,38.9315,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M4.8 — 2 km S of Yamato, Japan</n>
-      <description>Network: MULTI
-Time: 2026-12-24 23:00:23 UTC
-Magnitude: 4.8  Depth: 106.938 km
-Fault: 12km from Tsurukawa (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>139.4503,35.4465,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.06 — 3 km WSW of Cobb, CA</n>
-      <description>Network: EMSC
-Time: 2026-12-24 23:05:59 UTC
-Magnitude: 1.06  Depth: 0.51999998092651 km
-Fault: 3km from Collayami 2011 CFM (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-122.75267028809,38.807334899902,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M2.0 — 17 km NW of Sitka, Alaska</n>
-      <description>Network: USGS
-Time: 2026-12-24 23:06:24 UTC
-Magnitude: 2.0  Depth: 12.0 km
-Fault: 39km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-135.518,57.168,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.7 — 59 km WSW of Karluk, Alaska</n>
-      <description>Network: USGS
-Time: 2026-12-24 23:07:30 UTC
-Magnitude: 1.7  Depth: 84.0 km
-Fault: 133km from Unknown (fault zone)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-155.426,57.444,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M3.2 — PHILIPPINE ISLANDS REGION</n>
-      <description>Network: USGS
-Time: 2026-12-24 23:15:05 UTC
-Magnitude: 3.2  Depth: 17.0 km
-Fault: 26km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>122.79,15.17,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.81 — 6 km NW of The Geysers, CA</n>
-      <description>Network: EMSC
-Time: 2026-12-24 23:16:24 UTC
-Magnitude: 1.81  Depth: 3.329999923706 km
-Fault: 6km from Collayami 2011 CFM (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-122.80200195312,38.822666168213,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M2.3 — WESTERN MEDITERRANEAN SEA</n>
-      <description>Network: USGS
-Time: 2026-12-24 23:16:27 UTC
-Magnitude: 2.3  Depth: 40.0 km
-Fault: 26km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>0.7651,37.1523,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.6 — WESTERN TURKEY</n>
-      <description>Network: EMSC
-Time: 2026-12-24 23:19:04 UTC
-Magnitude: 1.6  Depth: 8.1 km
-Fault: 2km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>28.0207,39.2493,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M2.4 — ALBANIA</n>
-      <description>Network: EMSC
-Time: 2026-12-24 23:20:37 UTC
-Magnitude: 2.4  Depth: 15.0 km
-Fault: 11km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>19.634,41.908,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M0.78 — 8 km SW of Pinon Hills, CA</n>
-      <description>Network: EMSC
-Time: 2026-12-24 23:23:06 UTC
-Magnitude: 0.78  Depth: 8.4 km
-Fault: 0km from San Andreas (Mojave S) (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-117.71733,34.3875,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.8 — CENTRAL TURKEY</n>
-      <description>Network: USGS
-Time: 2026-12-24 23:23:28 UTC
-Magnitude: 1.8  Depth: 7.0 km
-Fault: 3km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>34.3297,40.0655,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.3 — EASTERN TURKEY</n>
-      <description>Network: EMSC
-Time: 2026-12-24 23:24:13 UTC
-Magnitude: 1.3  Depth: 7.0 km
-Fault: 1km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>39.3412,38.4735,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.0 — CENTRAL TURKEY</n>
-      <description>Network: EMSC
-Time: 2026-12-24 23:25:32 UTC
-Magnitude: 1.0  Depth: 7.0 km
-Fault: 20km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>36.1605,37.8312,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M2.33 — 7 km NE of Pāhala, Hawaii</n>
-      <description>Network: EMSC
-Time: 2026-12-24 23:25:52 UTC
-Magnitude: 2.33  Depth: 33.04999923706 km
-Fault: 0km from southwest rift zone (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-155.42733764648,19.249332427979,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.7 — EASTERN TURKEY</n>
-      <description>Network: MULTI
-Time: 2026-12-24 23:26:32 UTC
-Magnitude: 1.7  Depth: 13.7 km
-Fault: 2km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>43.7065,38.9332,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.0 — WESTERN TURKEY</n>
-      <description>Network: EMSC
-Time: 2026-12-24 23:28:42 UTC
-Magnitude: 1.0  Depth: 9.4 km
-Fault: 0km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>28.0445,39.2568,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M3.9 — OFFSHORE COQUIMBO, CHILE</n>
-      <description>Network: EMSC
-Time: 2026-12-24 23:29:15 UTC
-Magnitude: 3.9  Depth: 36.6 km
-Fault: 91km from Unknown (fault zone)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-71.51,-31.96,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M0.59 — 4 km SW of Anza, CA</n>
-      <description>Network: EMSC
-Time: 2026-12-24 23:32:29 UTC
-Magnitude: 0.59  Depth: 5.54 km
-Fault: 6km from San Jacinto (Anza) rev (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-116.7045,33.53683,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.6 — 28 km W of Tyonek, Alaska</n>
-      <description>Network: EMSC
-Time: 2026-12-24 23:33:06 UTC
-Magnitude: 1.6  Depth: 93.8 km
-Fault: 13km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-151.663,61.068,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M0.7 — 4 km ESE of Ontario, CA</n>
-      <description>Network: USGS
-Time: 2026-12-24 23:33:50 UTC
-Magnitude: 0.7  Depth: 4.81 km
-Fault: 4km from Fontana (Seismicity) (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-117.59483,34.03633,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M3.3 — OFFSHORE BIO-BIO, CHILE</n>
-      <description>Network: USGS
-Time: 2026-12-24 23:40:32 UTC
-Magnitude: 3.3  Depth: 31.2 km
-Fault: 43km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-73.76,-38.11,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M2.2 — 60 km W of Cantwell, Alaska</n>
-      <description>Network: USGS
-Time: 2026-12-24 23:44:50 UTC
-Magnitude: 2.2  Depth: 118.6 km
-Fault: 14km from West Muldrow-Alsek section (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-150.151,63.441,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.3 — IRAQ</n>
-      <description>Network: EMSC
-Time: 2026-12-24 23:45:35 UTC
-Magnitude: 1.3  Depth: 4.0 km
-Fault: 96km from Unknown (fault zone)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>42.479,36.8351,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M0.93 — 3 km NNW of The Geysers, CA</n>
-      <description>Network: USGS
-Time: 2026-12-24 23:49:27 UTC
-Magnitude: 0.93  Depth: 1.1299999952316 km
-Fault: 5km from Collayami 2011 CFM (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-122.77149963379,38.801666259766,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.3 — CENTRAL TURKEY</n>
-      <description>Network: EMSC
-Time: 2026-12-24 23:56:12 UTC
-Magnitude: 1.3  Depth: 7.0 km
-Fault: 24km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>34.4113,40.846,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.6 — 46 km NNW of Valdez, Alaska</n>
-      <description>Network: USGS
-Time: 2026-12-24 23:57:14 UTC
-Magnitude: 1.6  Depth: 28.1 km
-Fault: 64km from East section (fault zone)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-146.705,61.511,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M2.1 — 65 km W of Akhiok, Alaska</n>
-      <description>Network: EMSC
-Time: 2026-12-24 23:57:29 UTC
-Magnitude: 2.1  Depth: 8.6 km
-Fault: 100km from Unknown (fault zone)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-155.243,56.972,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M2.2 — WESTERN TURKEY</n>
-      <description>Network: USGS
-Time: 2026-12-24 23:58:59 UTC
-Magnitude: 2.2  Depth: 7.0 km
-Fault: 16km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>31.916,38.5748,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.4 — 8 km NE of Fox, Alaska</n>
-      <description>Network: USGS
-Time: 2026-12-25 00:01:35 UTC
-Magnitude: 1.4  Depth: 5.0 km
-Fault: 91km from Unknown (fault zone)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-147.465,65.003,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.0 — CENTRAL TURKEY</n>
-      <description>Network: EMSC
-Time: 2026-12-25 00:05:09 UTC
-Magnitude: 1.0  Depth: 30.8 km
-Fault: 0km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>33.9976,38.3885,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.7 — EASTERN TURKEY</n>
-      <description>Network: USGS
-Time: 2026-12-25 00:07:53 UTC
-Magnitude: 1.7  Depth: 7.0 km
-Fault: 5km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>43.729,38.9568,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.5 — WESTERN TURKEY</n>
-      <description>Network: EMSC
-Time: 2026-12-25 00:13:18 UTC
-Magnitude: 1.5  Depth: 7.0 km
-Fault: 8km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>28.9453,39.2498,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M2.2 — 21 km WSW of Nanwalek, Alaska</n>
-      <description>Network: EMSC
-Time: 2026-12-25 00:18:05 UTC
-Magnitude: 2.2  Depth: 46.7 km
-Fault: 136km from Unknown (fault zone)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-152.251,59.263,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M0.5 — 77 km W of Salamatof, Alaska</n>
-      <description>Network: EMSC
-Time: 2026-12-25 00:21:19 UTC
-Magnitude: 0.5  Depth: 5.0 km
-Fault: 24km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-152.723,60.53,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M3.9 — SULAWESI, INDONESIA</n>
-      <description>Network: EMSC
-Time: 2026-12-25 00:44:43 UTC
-Magnitude: 3.9  Depth: 10.0 km
-Fault: 20km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>122.69,-2.48,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.42 — 9 km NNE of Cambria, CA</n>
-      <description>Network: EMSC
-Time: 2026-12-25 00:45:34 UTC
-Magnitude: 1.42  Depth: 4.289999961853 km
-Fault: 2km from Oceanic - West Huasna (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-121.03299713135,35.638668060303,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M4.4 — NORTHERN PERU</n>
-      <description>Network: EMSC
-Time: 2026-12-25 00:50:15 UTC
-Magnitude: 4.4  Depth: 101.0 km
-Fault: 25km from EASTERN PERU THRUST FRONT (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-76.94,-5.04,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.7 — 66 km WNW of Happy Valley, Alaska</n>
-      <description>Network: USGS
-Time: 2026-12-25 00:57:07 UTC
-Magnitude: 1.7  Depth: 119.2 km
-Fault: 52km from Unknown (fault zone)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-152.859,60.13,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.88 — 10 km WNW of The Geysers, CA</n>
-      <description>Network: EMSC
-Time: 2026-12-25 01:01:57 UTC
-Magnitude: 1.88  Depth: 2.8399999141693 km
-Fault: 8km from Maacama 2011 CFM (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-122.85099792481,38.821166992188,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.4 — EASTERN TURKEY</n>
-      <description>Network: USGS
-Time: 2026-12-25 01:03:54 UTC
-Magnitude: 1.4  Depth: 15.5 km
-Fault: 1km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>41.8042,39.8268,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M2.5 — TARAPACA, CHILE</n>
-      <description>Network: USGS
-Time: 2026-12-25 01:07:04 UTC
-Magnitude: 2.5  Depth: 95.3 km
-Fault: 70km from Unknown (fault zone)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-69.27,-20.2,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.0 — EASTERN TURKEY</n>
-      <description>Network: EMSC
-Time: 2026-12-25 01:10:59 UTC
-Magnitude: 1.0  Depth: 7.0 km
-Fault: 7km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>43.7332,38.9857,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.4 — DODECANESE IS.-TURKEY BORDER REG</n>
-      <description>Network: EMSC
-Time: 2026-12-25 01:12:56 UTC
-Magnitude: 1.4  Depth: 11.0 km
-Fault: 7km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>27.3094,36.9071,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M3.5 — MYANMAR</n>
-      <description>Network: EMSC
-Time: 2026-12-25 01:15:55 UTC
-Magnitude: 3.5  Depth: 127.0 km
-Fault: 1km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>94.121,23.13,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M2.8 — ANTOFAGASTA, CHILE</n>
-      <description>Network: EMSC
-Time: 2026-12-25 01:17:51 UTC
-Magnitude: 2.8  Depth: 86.3 km
-Fault: 152km from de Atacama segmento Salar del Carmen? (inter-fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-68.7,-23.74,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M0.79 — 2 km N of The Geysers, CA</n>
-      <description>Network: EMSC
-Time: 2026-12-25 01:19:36 UTC
-Magnitude: 0.79  Depth: 1.0900000333786 km
-Fault: 5km from Collayami 2011 CFM (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-122.76000213623,38.793998718262,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M0.49 — 3 km SW of Anza, CA</n>
-      <description>Network: EMSC
-Time: 2026-12-25 01:21:37 UTC
-Magnitude: 0.49  Depth: 4.97 km
-Fault: 6km from San Jacinto (Anza) rev (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-116.70283,33.53867,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.1 — EASTERN TURKEY</n>
-      <description>Network: USGS
-Time: 2026-12-25 01:23:39 UTC
-Magnitude: 1.1  Depth: 7.7 km
-Fault: 6km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>42.02,39.8307,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M2.2 — 35 km SE of Chignik, Alaska</n>
-      <description>Network: USGS
-Time: 2026-12-25 01:24:40 UTC
-Magnitude: 2.2  Depth: 59.3 km
-Fault: 201km from Unknown (inter-fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-158.06,56.037,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.0 — 40 km E of Port Alsworth, Alaska</n>
-      <description>Network: EMSC
-Time: 2026-12-25 01:26:25 UTC
-Magnitude: 1.0  Depth: 5.0 km
-Fault: 19km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-153.585,60.248,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M3.7 — PANAMA</n>
-      <description>Network: USGS
-Time: 2026-12-25 01:27:20 UTC
-Magnitude: 3.7  Depth: 7.0 km
-Fault: 7km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-80.6921,7.5887,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M3.0 — NORTH ISLAND OF NEW ZEALAND</n>
-      <description>Network: USGS
-Time: 2026-12-25 01:28:37 UTC
-Magnitude: 3.0  Depth: 173.5 km
-Fault: 1km from Tauranga 3 (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>176.6205,-37.575,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.76 — 12 km SSE of Volcano, Hawaii</n>
-      <description>Network: EMSC
-Time: 2026-12-25 01:29:38 UTC
-Magnitude: 1.76  Depth: 2.6500000953674 km
-Fault: 2km from 'Ainahou section (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-155.19416809082,19.340333938599,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M2.6 — SICILY, ITALY</n>
-      <description>Network: EMSC
-Time: 2026-12-25 01:32:10 UTC
-Magnitude: 2.6  Depth: 190.1 km
-Fault: 37km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>15.4903,38.9343,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.27 — 3 km NE of San Ramon, CA</n>
-      <description>Network: USGS
-Time: 2026-12-25 01:33:01 UTC
-Magnitude: 1.27  Depth: 7.1199998855591 km
-Fault: 0km from Mount Diablo Thrust North CFM (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-121.96016693115,37.80016708374,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M3.4 — MINDORO, PHILIPPINES</n>
-      <description>Network: EMSC
-Time: 2026-12-25 01:35:21 UTC
-Magnitude: 3.4  Depth: 109.0 km
-Fault: 4km from Lubang Fault South (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>120.57,13.61,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.4 — EASTERN TURKEY</n>
-      <description>Network: USGS
-Time: 2026-12-25 01:37:39 UTC
-Magnitude: 1.4  Depth: 7.0 km
-Fault: 2km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>43.6735,38.9115,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.4 — 21 km NW of Karluk, Alaska</n>
-      <description>Network: EMSC
-Time: 2026-12-25 01:40:38 UTC
-Magnitude: 1.4  Depth: 64.0 km
-Fault: 120km from Unknown (fault zone)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-154.708,57.706,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M3.0 — TARAPACA, CHILE</n>
-      <description>Network: EMSC
-Time: 2026-12-25 01:42:11 UTC
-Magnitude: 3.0  Depth: 118.5 km
-Fault: 94km from Falla Sama-Calientes (fault zone)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-69.25,-18.53,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M3.0 — PUERTO RICO REGION</n>
-      <description>Network: USGS
-Time: 2026-12-25 01:45:45 UTC
-Magnitude: 3.0  Depth: 21.2 km
-Fault: 24km from Unknown (near fault)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-66.9887,18.9417,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M3.6 — OFFSHORE ATACAMA, CHILE</n>
-      <description>Network: EMSC
-Time: 2026-12-25 01:45:55 UTC
-Magnitude: 3.6  Depth: 27.4 km
-Fault: 70km from Unknown (fault zone)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-71.45,-28.52,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
       <n>M1.5 — 90 km WNW of Aleneva, Alaska</n>
-      <description>Network: MULTI
+      <description>Network: USGS
 Time: 2026-12-25 01:48:35 UTC
 Magnitude: 1.5  Depth: 93.5 km
 Fault: 158km from Unknown (inter-fault)</description>
@@ -1009,7 +224,7 @@ Fault: 158km from Unknown (inter-fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.6 — CAUCASUS REGION, RUSSIA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 01:49:25 UTC
 Magnitude: 2.6  Depth: 10.0 km
 Fault: 34km from Unknown (near fault)</description>
@@ -1027,7 +242,7 @@ Fault: 16km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.9 — OFFSHORE BIO-BIO, CHILE</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 01:57:35 UTC
 Magnitude: 2.9  Depth: 22.6 km
 Fault: 48km from Unknown (near fault)</description>
@@ -1069,6 +284,15 @@ Magnitude: 2.7  Depth: 95.9 km
 Fault: 234km from Unknown (inter-fault)</description>
       <styleUrl>#isolated</styleUrl>
       <Point><coordinates>-69.53,-27.71,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M-0.69 — 67 km WNW of Beluga, Alaska</n>
+      <description>Network: USGS
+Time: 2026-12-25 02:10:33 UTC
+Magnitude: -0.69  Depth: 1.37 km
+Fault: 25km from Unknown (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-152.27266666667,61.325,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M1.9 — EASTERN TURKEY</n>
@@ -1117,7 +341,7 @@ Fault: 7km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.54 — 23 km ENE of Grapevine, CA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 02:25:48 UTC
 Magnitude: 1.54  Depth: 8.02 km
 Fault: 10km from Garlock (West) (near fault)</description>
@@ -1126,7 +350,7 @@ Fault: 10km from Garlock (West) (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M0.06 — 15 km SSE of Anza, CA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 02:26:04 UTC
 Magnitude: 0.06  Depth: 6.35 km
 Fault: 10km from San Jacinto (Coyote Creek) (near fault)</description>
@@ -1144,7 +368,7 @@ Fault: 73km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M3.6 — NIAS REGION, INDONESIA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 02:29:19 UTC
 Magnitude: 3.6  Depth: 10.0 km
 Fault: 57km from Unknown (fault zone)</description>
@@ -1153,7 +377,7 @@ Fault: 57km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M3.2 — OFFSHORE ATACAMA, CHILE</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 02:31:42 UTC
 Magnitude: 3.2  Depth: 28.9 km
 Fault: 76km from Unknown (fault zone)</description>
@@ -1162,7 +386,7 @@ Fault: 76km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M0.5 — 76 km NW of Ninilchik, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 02:34:06 UTC
 Magnitude: 0.5  Depth: 5.0 km
 Fault: 28km from Unknown (near fault)</description>
@@ -1189,7 +413,7 @@ Fault: 40km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.7 — SPAIN</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 02:44:00 UTC
 Magnitude: 1.7  Depth: 30.0 km
 Fault: 64km from Unknown (fault zone)</description>
@@ -1198,7 +422,7 @@ Fault: 64km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M4.8 — 17 km WSW of Orkney, South Africa</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 02:47:09 UTC
 Magnitude: 4.8  Depth: 10.0 km
 Fault: unavailable</description>
@@ -1216,7 +440,7 @@ Fault: 56km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M4.1 — BANDA SEA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 02:49:56 UTC
 Magnitude: 4.1  Depth: 242.0 km
 Fault: 1km from Unknown (ON FAULT)</description>
@@ -1225,7 +449,7 @@ Fault: 1km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.06 — 6 km NW of The Geysers, CA</n>
-      <description>Network: MULTI
+      <description>Network: EMSC
 Time: 2026-12-25 02:52:00 UTC
 Magnitude: 1.06  Depth: 2.3099999427795 km
 Fault: 6km from Collayami 2011 CFM (ON FAULT)</description>
@@ -1234,7 +458,7 @@ Fault: 6km from Collayami 2011 CFM (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M3.7 — ANTOFAGASTA, CHILE</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 02:53:30 UTC
 Magnitude: 3.7  Depth: 20.8 km
 Fault: 24km from de Atacama segmento Salar del Carmen? (near fault)</description>
@@ -1243,7 +467,7 @@ Fault: 24km from de Atacama segmento Salar del Carmen? (near fault)</description
     </Placemark>
     <Placemark>
       <n>M0.5 — 86 km NNW of Karluk, Alaska</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 02:53:45 UTC
 Magnitude: 0.5  Depth: 5.0 km
 Fault: 184km from Unknown (inter-fault)</description>
@@ -1252,7 +476,7 @@ Fault: 184km from Unknown (inter-fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.0 — SWITZERLAND</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 02:54:59 UTC
 Magnitude: 1.0  Depth: 4.2 km
 Fault: 9km from Unknown (ON FAULT)</description>
@@ -1260,8 +484,17 @@ Fault: 9km from Unknown (ON FAULT)</description>
       <Point><coordinates>7.3296,46.3181,0</coordinates></Point>
     </Placemark>
     <Placemark>
+      <n>M2.1 — OREGON</n>
+      <description>Network: EMSC
+Time: 2026-12-25 03:04:12 UTC
+Magnitude: 2.1  Depth: 7.0 km
+Fault: 60km from Juniper Mountain fault (fault zone)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-117.9785,44.7958,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
       <n>M3.1 — OFFSHORE VALPARAISO, CHILE</n>
-      <description>Network: USGS
+      <description>Network: MULTI
 Time: 2026-12-25 03:05:08 UTC
 Magnitude: 3.1  Depth: 8.0 km
 Fault: 68km from Unknown (fault zone)</description>
@@ -1270,7 +503,7 @@ Fault: 68km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M2.7 — OFFSHORE EL SALVADOR</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 03:06:38 UTC
 Magnitude: 2.7  Depth: 30.0 km
 Fault: 72km from Santa Ana Fault (fault zone)</description>
@@ -1279,7 +512,7 @@ Fault: 72km from Santa Ana Fault (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M1.73 — 8 km W of Cobb, CA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 03:09:03 UTC
 Magnitude: 1.73  Depth: 1.6599999666214 km
 Fault: 6km from Collayami 2011 CFM (ON FAULT)</description>
@@ -1297,7 +530,7 @@ Fault: 15km from East Negros Fault North (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.9 — 56 km NW of Port Alsworth, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 03:17:44 UTC
 Magnitude: 1.9  Depth: 70.7 km
 Fault: 53km from Unknown (fault zone)</description>
@@ -1333,7 +566,7 @@ Fault: 4km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.23 — 5 km SE of Maria Antonia, Puerto Rico</n>
-      <description>Network: MULTI
+      <description>Network: USGS
 Time: 2026-12-25 03:30:07 UTC
 Magnitude: 2.23  Depth: 11.87 km
 Fault: 28km from Great Southern Puerto Rico Fault (near fault)</description>
@@ -1350,8 +583,17 @@ Fault: 10km from Kongwak Monocline (near fault)</description>
       <Point><coordinates>145.8997,-38.3915,0</coordinates></Point>
     </Placemark>
     <Placemark>
+      <n>M0.83 — 89 km W of Adak, Alaska</n>
+      <description>Network: EMSC
+Time: 2026-12-25 03:34:09 UTC
+Magnitude: 0.83  Depth: 7.17 km
+Fault: 152km from Unknown (inter-fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-177.92966666667,51.8495,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
       <n>M3.1 — OFF E. COAST OF N. ISLAND, N.Z.</n>
-      <description>Network: USGS
+      <description>Network: MULTI
 Time: 2026-12-25 03:38:23 UTC
 Magnitude: 3.1  Depth: 183.2 km
 Fault: 68km from Unknown (fault zone)</description>
@@ -1378,7 +620,7 @@ Fault: 3km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M3.0 — MADEIRA ISLANDS, PORTUGAL REGION</n>
-      <description>Network: MULTI
+      <description>Network: USGS
 Time: 2026-12-25 03:51:31 UTC
 Magnitude: 3.0  Depth: 10.0 km
 Fault: 225km from Unknown (inter-fault)</description>
@@ -1395,13 +637,13 @@ Fault: 42km from Falla Sama-Calientes (near fault)</description>
       <Point><coordinates>-69.91,-18.37,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M3.59 — 21 km SE of Pinnacles, CA</n>
+      <n>M3.7 — CENTRAL CALIFORNIA</n>
       <description>Network: EMSC
 Time: 2026-12-25 03:54:25 UTC
-Magnitude: 3.59  Depth: 9.8400001525879 km
+Magnitude: 3.7  Depth: 9.8 km
 Fault: 2km from San Andreas (Creeping Section) 2011 CFM (ON FAULT)</description>
       <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-120.96099853516,36.40633392334,0</coordinates></Point>
+      <Point><coordinates>-120.961,36.4063,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M2.6 — SAN JUAN, ARGENTINA</n>
@@ -1432,7 +674,7 @@ Fault: 3km from Calaveras (So) - Paicines extension 2011 CFM (ON FAULT)</descrip
     </Placemark>
     <Placemark>
       <n>M3.3 — MANIPUR, INDIA REGION</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 04:05:57 UTC
 Magnitude: 3.3  Depth: 68.0 km
 Fault: 29km from Unknown (near fault)</description>
@@ -1441,7 +683,7 @@ Fault: 29km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.7 — PAPUA, INDONESIA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 04:12:44 UTC
 Magnitude: 2.7  Depth: 10.0 km
 Fault: 6km from Unknown (ON FAULT)</description>
@@ -1450,7 +692,7 @@ Fault: 6km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.4 — 44 km WNW of Beluga, Alaska</n>
-      <description>Network: MULTI
+      <description>Network: EMSC
 Time: 2026-12-25 04:14:04 UTC
 Magnitude: 2.4  Depth: 91.3 km
 Fault: 18km from Unknown (near fault)</description>
@@ -1459,7 +701,7 @@ Fault: 18km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.9 — ANTOFAGASTA, CHILE</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 04:17:15 UTC
 Magnitude: 2.9  Depth: 86.2 km
 Fault: 130km from de Atacama segmento Salar del Carmen? (fault zone)</description>
@@ -1467,17 +709,17 @@ Fault: 130km from de Atacama segmento Salar del Carmen? (fault zone)</descriptio
       <Point><coordinates>-69.01,-23.84,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M2.7 — OFFSHORE NORTHERN CALIFORNIA</n>
-      <description>Network: EMSC
+      <n>M2.67 — 33 km WSW of Ferndale, CA</n>
+      <description>Network: USGS
 Time: 2026-12-25 04:33:15 UTC
-Magnitude: 2.7  Depth: 23.7 km
+Magnitude: 2.67  Depth: 23.729999542236 km
 Fault: 6km from Bear River fault zone (ON FAULT)</description>
       <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-124.6507,40.511,0</coordinates></Point>
+      <Point><coordinates>-124.6506652832,40.511001586914,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M4.0 — OAXACA, MEXICO</n>
-      <description>Network: MULTI
+      <description>Network: USGS
 Time: 2026-12-25 04:34:19 UTC
 Magnitude: 4.0  Depth: 125.9 km
 Fault: 42km from Tonala Fault (near fault)</description>
@@ -1486,7 +728,7 @@ Fault: 42km from Tonala Fault (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M3.5 — MOLUCCA SEA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 04:34:22 UTC
 Magnitude: 3.5  Depth: 14.0 km
 Fault: 27km from Unknown (near fault)</description>
@@ -1495,7 +737,7 @@ Fault: 27km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M0.53 — 23 km ESE of Anza, CA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 04:38:30 UTC
 Magnitude: 0.53  Depth: 11.18 km
 Fault: 3km from San Jacinto (Clark) rev (ON FAULT)</description>
@@ -1504,7 +746,7 @@ Fault: 3km from San Jacinto (Clark) rev (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.9 — WESTERN TURKEY</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 04:39:38 UTC
 Magnitude: 1.9  Depth: 7.0 km
 Fault: 14km from Unknown (near fault)</description>
@@ -1522,7 +764,7 @@ Fault: 68km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M1.8 — 16 km NNE of Whittier, Alaska</n>
-      <description>Network: USGS
+      <description>Network: MULTI
 Time: 2026-12-25 04:47:59 UTC
 Magnitude: 1.8  Depth: 4.3 km
 Fault: 97km from Talkeetna West section (fault zone)</description>
@@ -1540,7 +782,7 @@ Fault: 2km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.26 — 4 km NE of Beaumont, CA</n>
-      <description>Network: MULTI
+      <description>Network: EMSC
 Time: 2026-12-25 05:01:22 UTC
 Magnitude: 1.26  Depth: 15.38 km
 Fault: 0km from San Gorgonio Pass (ON FAULT)</description>
@@ -1549,7 +791,7 @@ Fault: 0km from San Gorgonio Pass (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M4.3 — 297 km ESE of Attu Station, Alaska</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 05:03:30 UTC
 Magnitude: 4.3  Depth: 1.2 km
 Fault: 62km from Unknown (fault zone)</description>
@@ -1558,7 +800,7 @@ Fault: 62km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M1.9 — 49 km N of Chickaloon, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 05:05:28 UTC
 Magnitude: 1.9  Depth: 20.0 km
 Fault: 38km from Unknown (near fault)</description>
@@ -1566,17 +808,17 @@ Fault: 38km from Unknown (near fault)</description>
       <Point><coordinates>-148.434,62.239,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M2.7 — PUERTO RICO</n>
+      <n>M2.67 — 5 km NNE of Villalba, Puerto Rico</n>
       <description>Network: EMSC
 Time: 2026-12-25 05:06:22 UTC
-Magnitude: 2.7  Depth: 55.1 km
+Magnitude: 2.67  Depth: 55.1 km
 Fault: 13km from Cerrillos Fault (near fault)</description>
       <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-66.4747,18.1698,0</coordinates></Point>
+      <Point><coordinates>-66.474666666667,18.169833333333,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M1.2 — EASTERN TURKEY</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 05:07:24 UTC
 Magnitude: 1.2  Depth: 7.0 km
 Fault: 1km from Unknown (ON FAULT)</description>
@@ -1585,7 +827,7 @@ Fault: 1km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M0.9 — 86 km NW of Karluk, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 05:14:47 UTC
 Magnitude: 0.9  Depth: 5.0 km
 Fault: 185km from Unknown (inter-fault)</description>
@@ -1593,10 +835,10 @@ Fault: 185km from Unknown (inter-fault)</description>
       <Point><coordinates>-155.366,58.175,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M3.0 — PUERTO RICO</n>
+      <n>M3.02 — 2 km SE of Maria Antonia, Puerto Rico</n>
       <description>Network: EMSC
 Time: 2026-12-25 05:18:07 UTC
-Magnitude: 3.0  Depth: 14.6 km
+Magnitude: 3.02  Depth: 14.58 km
 Fault: 27km from South Lajas Fault (near fault)</description>
       <styleUrl>#isolated</styleUrl>
       <Point><coordinates>-66.873,17.9585,0</coordinates></Point>
@@ -1612,7 +854,7 @@ Fault: 5km from Pu'u Mo'o section (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.24 — 13 km S of Anza, CA</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 05:24:47 UTC
 Magnitude: 1.24  Depth: 6.6 km
 Fault: 10km from San Jacinto (Coyote Creek) (near fault)</description>
@@ -1621,7 +863,7 @@ Fault: 10km from San Jacinto (Coyote Creek) (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.2 — 83 km ESE of Ugashik, Alaska</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 05:25:48 UTC
 Magnitude: 2.2  Depth: 16.5 km
 Fault: 158km from Unknown (inter-fault)</description>
@@ -1630,7 +872,7 @@ Fault: 158km from Unknown (inter-fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.83 — 34 km SW of Mina, Nevada</n>
-      <description>Network: MULTI
+      <description>Network: USGS
 Time: 2026-12-25 05:26:31 UTC
 Magnitude: 1.83  Depth: 0.0258 km
 Fault: 4km from Unnamed faults (ON FAULT)</description>
@@ -1639,7 +881,7 @@ Fault: 4km from Unnamed faults (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.3 — 15 km SSW of Nanwalek, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 05:32:40 UTC
 Magnitude: 2.3  Depth: 55.9 km
 Fault: 122km from Unknown (fault zone)</description>
@@ -1648,7 +890,7 @@ Fault: 122km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M1.3 — 63 km ESE of Knik River, Alaska</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 05:37:06 UTC
 Magnitude: 1.3  Depth: 25.4 km
 Fault: 64km from East section (fault zone)</description>
@@ -1656,13 +898,13 @@ Fault: 64km from East section (fault zone)</description>
       <Point><coordinates>-147.812,61.24,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M2.54 — 6 km SSW of Indios, Puerto Rico</n>
-      <description>Network: MULTI
+      <n>M2.5 — PUERTO RICO REGION</n>
+      <description>Network: EMSC
 Time: 2026-12-25 05:39:21 UTC
-Magnitude: 2.54  Depth: 14.56 km
+Magnitude: 2.5  Depth: 14.6 km
 Fault: 28km from Great Southern Puerto Rico Fault (near fault)</description>
       <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-66.839166666667,17.942833333333,0</coordinates></Point>
+      <Point><coordinates>-66.8392,17.9428,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M3.0 — TARAPACA, CHILE</n>
@@ -1675,7 +917,7 @@ Fault: 60km from Atajaña (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M2.1 — EASTERN MEDITERRANEAN SEA</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 05:45:28 UTC
 Magnitude: 2.1  Depth: 20.2 km
 Fault: 45km from Unknown (near fault)</description>
@@ -1684,7 +926,7 @@ Fault: 45km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M4.5 — KEPULAUAN TALAUD, INDONESIA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 05:48:36 UTC
 Magnitude: 4.5  Depth: 68.0 km
 Fault: 55km from Unknown (fault zone)</description>
@@ -1693,7 +935,7 @@ Fault: 55km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M3.7 — MINDANAO, PHILIPPINES</n>
-      <description>Network: MULTI
+      <description>Network: EMSC
 Time: 2026-12-25 05:56:59 UTC
 Magnitude: 3.7  Depth: 17.0 km
 Fault: 44km from Unknown (near fault)</description>
@@ -1711,7 +953,7 @@ Fault: unavailable</description>
     </Placemark>
     <Placemark>
       <n>M1.3 — EASTERN TURKEY</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 06:01:38 UTC
 Magnitude: 1.3  Depth: 0.8 km
 Fault: 5km from Unknown (ON FAULT)</description>
@@ -1747,7 +989,7 @@ Fault: 7km from Collayami 2011 CFM (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M3.4 — MINDANAO, PHILIPPINES</n>
-      <description>Network: USGS
+      <description>Network: MULTI
 Time: 2026-12-25 06:17:53 UTC
 Magnitude: 3.4  Depth: 5.0 km
 Fault: 1km from Surigao Fault (ON FAULT)</description>
@@ -1765,7 +1007,7 @@ Fault: 44km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.2 — CENTRAL TURKEY</n>
-      <description>Network: MULTI
+      <description>Network: USGS
 Time: 2026-12-25 06:26:21 UTC
 Magnitude: 1.2  Depth: 10.1 km
 Fault: 61km from Unknown (fault zone)</description>
@@ -1783,7 +1025,7 @@ Fault: 21km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M0.89 — 32 km NNE of Amboy, Washington</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 06:30:32 UTC
 Magnitude: 0.89  Depth: 11.36 km
 Fault: 58km from Lacamas Lake fault (fault zone)</description>
@@ -1864,7 +1106,7 @@ Fault: 4km from Brawley (Seismic Zone) alt 2 (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M0.7 — 9 km ESE of Yucaipa, CA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 07:09:44 UTC
 Magnitude: 0.7  Depth: 9.13 km
 Fault: 4km from San Andreas (San Bernardino S) (ON FAULT)</description>
@@ -1891,7 +1133,7 @@ Fault: 8km from Mixco Fault (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.7 — WESTERN TURKEY</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 07:20:41 UTC
 Magnitude: 1.7  Depth: 53.3 km
 Fault: 3km from Unknown (ON FAULT)</description>
@@ -1900,7 +1142,7 @@ Fault: 3km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.7 — TARAPACA, CHILE</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 07:27:15 UTC
 Magnitude: 2.7  Depth: 120.3 km
 Fault: 71km from Chuculay 3 (fault zone)</description>
@@ -1909,7 +1151,7 @@ Fault: 71km from Chuculay 3 (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M1.6 — EASTERN TURKEY</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 07:31:37 UTC
 Magnitude: 1.6  Depth: 7.0 km
 Fault: 10km from Unknown (near fault)</description>
@@ -1918,7 +1160,7 @@ Fault: 10km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.2 — NEAR THE COAST OF WESTERN TURKEY</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 07:36:44 UTC
 Magnitude: 1.2  Depth: 7.0 km
 Fault: 4km from Unknown (ON FAULT)</description>
@@ -1927,7 +1169,7 @@ Fault: 4km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.4 — EASTERN TURKEY</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 07:43:38 UTC
 Magnitude: 1.4  Depth: 6.3 km
 Fault: 6km from Unknown (ON FAULT)</description>
@@ -1936,7 +1178,7 @@ Fault: 6km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.2 — CENTRAL TURKEY</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 07:45:26 UTC
 Magnitude: 2.2  Depth: 13.6 km
 Fault: 3km from Unknown (ON FAULT)</description>
@@ -1954,7 +1196,7 @@ Fault: 5km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.2 — 28 km SW of Karluk, Alaska</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 07:50:02 UTC
 Magnitude: 2.2  Depth: 45.1 km
 Fault: 95km from Unknown (fault zone)</description>
@@ -1972,7 +1214,7 @@ Fault: 22km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.3 — 45 km ESE of Port Alsworth, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 07:52:27 UTC
 Magnitude: 1.3  Depth: 184.3 km
 Fault: 36km from Unknown (near fault)</description>
@@ -1981,7 +1223,7 @@ Fault: 36km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M3.4 — OFFSHORE MICHOACAN, MEXICO</n>
-      <description>Network: USGS
+      <description>Network: MULTI
 Time: 2026-12-25 07:55:58 UTC
 Magnitude: 3.4  Depth: 8.4 km
 Fault: 39km from Unknown (near fault)</description>
@@ -1999,7 +1241,7 @@ Fault: 81km from Middle America Trench megathrust (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M1.82 — 9 km WNW of The Geysers, CA</n>
-      <description>Network: MULTI
+      <description>Network: EMSC
 Time: 2026-12-25 08:13:12 UTC
 Magnitude: 1.82  Depth: 2.2999999523163 km
 Fault: 8km from Maacama 2011 CFM (ON FAULT)</description>
@@ -2008,7 +1250,7 @@ Fault: 8km from Maacama 2011 CFM (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.7 — CANARY ISLANDS, SPAIN REGION</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 08:15:57 UTC
 Magnitude: 2.7  Depth: 30.0 km
 Fault: unavailable</description>
@@ -2089,7 +1331,7 @@ Fault: 73km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M3.1 — BAJA CALIFORNIA, MEXICO</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 08:29:44 UTC
 Magnitude: 3.1  Depth: 20.6 km
 Fault: 13km from Agua Blanca (near fault)</description>
@@ -2125,7 +1367,7 @@ Fault: 37km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.6 — ANTOFAGASTA, CHILE</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 08:41:28 UTC
 Magnitude: 2.6  Depth: 132.5 km
 Fault: 126km from Chuculay 3 (fault zone)</description>
@@ -2134,7 +1376,7 @@ Fault: 126km from Chuculay 3 (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M3.2 — 85 km SSE of Sand Point, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 08:41:53 UTC
 Magnitude: 3.2  Depth: 6.0 km
 Fault: 94km from Unknown (fault zone)</description>
@@ -2152,7 +1394,7 @@ Fault: 15km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.1 — 61 km WNW of Nanwalek, Alaska</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 08:48:21 UTC
 Magnitude: 2.1  Depth: 87.5 km
 Fault: 107km from Unknown (fault zone)</description>
@@ -2161,7 +1403,7 @@ Fault: 107km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M2.0 — EASTERN TURKEY</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 08:49:42 UTC
 Magnitude: 2.0  Depth: 7.0 km
 Fault: 2km from Unknown (ON FAULT)</description>
@@ -2170,7 +1412,7 @@ Fault: 2km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.2 — WESTERN TURKEY</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 08:52:08 UTC
 Magnitude: 1.2  Depth: 7.2 km
 Fault: 16km from Unknown (near fault)</description>
@@ -2179,7 +1421,7 @@ Fault: 16km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.1 — WESTERN TURKEY</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 08:52:57 UTC
 Magnitude: 1.1  Depth: 7.0 km
 Fault: 0km from Unknown (ON FAULT)</description>
@@ -2187,17 +1429,17 @@ Fault: 0km from Unknown (ON FAULT)</description>
       <Point><coordinates>29.2313,37.6217,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M2.14 — 13 km SE of Pāhala, Hawaii</n>
+      <n>M2.1 — ISLAND OF HAWAII, HAWAII</n>
       <description>Network: USGS
 Time: 2026-12-25 08:55:57 UTC
-Magnitude: 2.14  Depth: 30.030000686646 km
+Magnitude: 2.1  Depth: 30.0 km
 Fault: 7km from southwest rift zone (ON FAULT)</description>
       <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-155.38450622559,19.124332427979,0</coordinates></Point>
+      <Point><coordinates>-155.3845,19.1243,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M1.9 — 28 km NW of Susitna, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 09:03:56 UTC
 Magnitude: 1.9  Depth: 64.3 km
 Fault: 36km from Susitna section (near fault)</description>
@@ -2206,7 +1448,7 @@ Fault: 36km from Susitna section (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M3.6 — OFFSHORE CHIAPAS, MEXICO</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 09:08:14 UTC
 Magnitude: 3.6  Depth: 24.5 km
 Fault: 74km from Middle America Trench megathrust (fault zone)</description>
@@ -2215,7 +1457,7 @@ Fault: 74km from Middle America Trench megathrust (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M1.5 — 18 km NE of Chitina, Alaska</n>
-      <description>Network: MULTI
+      <description>Network: USGS
 Time: 2026-12-25 09:11:23 UTC
 Magnitude: 1.5  Depth: 12.6 km
 Fault: 109km from Unknown (fault zone)</description>
@@ -2224,7 +1466,7 @@ Fault: 109km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M1.08 — 7 km WNW of Cobb, CA</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 09:12:01 UTC
 Magnitude: 1.08  Depth: 2.2200000286102 km
 Fault: 5km from Collayami 2011 CFM (ON FAULT)</description>
@@ -2242,7 +1484,7 @@ Fault: 178km from Unknown (inter-fault)</description>
     </Placemark>
     <Placemark>
       <n>M3.6 — OFFSHORE GUATEMALA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 09:17:46 UTC
 Magnitude: 3.6  Depth: 73.3 km
 Fault: 86km from Tononicapan Fault (fault zone)</description>
@@ -2251,7 +1493,7 @@ Fault: 86km from Tononicapan Fault (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M1.3 — CENTRAL TURKEY</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 09:19:37 UTC
 Magnitude: 1.3  Depth: 6.1 km
 Fault: 16km from Unknown (near fault)</description>
@@ -2260,7 +1502,7 @@ Fault: 16km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.0 — WESTERN TURKEY</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 09:23:45 UTC
 Magnitude: 1.0  Depth: 10.4 km
 Fault: 4km from Unknown (ON FAULT)</description>
@@ -2269,7 +1511,7 @@ Fault: 4km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.5 — WESTERN TURKEY</n>
-      <description>Network: MULTI
+      <description>Network: USGS
 Time: 2026-12-25 09:25:19 UTC
 Magnitude: 2.5  Depth: 7.0 km
 Fault: 4km from Unknown (ON FAULT)</description>
@@ -2278,7 +1520,7 @@ Fault: 4km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.5 — EASTERN TURKEY</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 09:30:35 UTC
 Magnitude: 1.5  Depth: 10.6 km
 Fault: 11km from Unknown (near fault)</description>
@@ -2287,7 +1529,7 @@ Fault: 11km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.3 — EASTERN TURKEY</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 09:33:23 UTC
 Magnitude: 2.3  Depth: 8.6 km
 Fault: 1km from Unknown (ON FAULT)</description>
@@ -2296,7 +1538,7 @@ Fault: 1km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.5 — WESTERN TURKEY</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 09:41:04 UTC
 Magnitude: 1.5  Depth: 7.0 km
 Fault: 3km from Unknown (ON FAULT)</description>
@@ -2314,7 +1556,7 @@ Fault: 226km from Unknown (inter-fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.1 — EASTERN TURKEY</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 09:50:19 UTC
 Magnitude: 1.1  Depth: 7.0 km
 Fault: 12km from Unknown (near fault)</description>
@@ -2323,7 +1565,7 @@ Fault: 12km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.94 — 12 km SSE of Fern Forest, Hawaii</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 09:52:24 UTC
 Magnitude: 1.94  Depth: 4.8699998855591 km
 Fault: 2km from Pulama Pali section (ON FAULT)</description>
@@ -2332,7 +1574,7 @@ Fault: 2km from Pulama Pali section (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.6 — WESTERN TURKEY</n>
-      <description>Network: MULTI
+      <description>Network: USGS
 Time: 2026-12-25 09:52:47 UTC
 Magnitude: 1.6  Depth: 8.4 km
 Fault: 4km from Unknown (ON FAULT)</description>
@@ -2359,7 +1601,7 @@ Fault: 143km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M3.0 — 62 km SSE of Sand Point, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 10:01:50 UTC
 Magnitude: 3.0  Depth: 1.4 km
 Fault: 119km from Unknown (fault zone)</description>
@@ -2386,7 +1628,7 @@ Fault: 61km from East section (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M0.76 — 6 km WNW of Cobb, CA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 10:07:23 UTC
 Magnitude: 0.76  Depth: 1.3200000524521 km
 Fault: 3km from Collayami 2011 CFM (ON FAULT)</description>
@@ -2395,7 +1637,7 @@ Fault: 3km from Collayami 2011 CFM (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.1 — 70 km NW of Ninilchik, Alaska</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 10:10:34 UTC
 Magnitude: 1.1  Depth: 16.8 km
 Fault: 33km from Unknown (near fault)</description>
@@ -2431,7 +1673,7 @@ Fault: 54km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M1.8 — 57 km E of Egegik, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 10:19:45 UTC
 Magnitude: 1.8  Depth: 0.3 km
 Fault: 226km from Unknown (inter-fault)</description>
@@ -2449,7 +1691,7 @@ Fault: 23km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M3.2 — OAXACA, MEXICO</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 10:24:31 UTC
 Magnitude: 3.2  Depth: 3.3 km
 Fault: 77km from Middle America Trench megathrust (fault zone)</description>
@@ -2485,7 +1727,7 @@ Fault: 71km from Chuculay 3 (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M2.4 — 64 km SE of Denali National Park, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 10:40:19 UTC
 Magnitude: 2.4  Depth: 126.8 km
 Fault: 9km from Tonzona-Muldrow section (ON FAULT)</description>
@@ -2521,7 +1763,7 @@ Fault: 4km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M3.8 — COOK STRAIT, NEW ZEALAND</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 10:43:19 UTC
 Magnitude: 3.8  Depth: 15.2 km
 Fault: 2km from Needles (ON FAULT)</description>
@@ -2538,17 +1780,17 @@ Fault: 2km from Las Positas (ON FAULT)</description>
       <Point><coordinates>-121.80616760254,37.588333129883,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M3.2 — 33 km NW of Whites City, New Mexico</n>
-      <description>Network: EMSC
+      <n>M3.2 — NEW MEXICO</n>
+      <description>Network: USGS
 Time: 2026-12-25 10:48:00 UTC
-Magnitude: 3.2  Depth: 3.635 km
+Magnitude: 3.2  Depth: 3.6 km
 Fault: 78km from West Delaware Mountains fault zone (fault zone)</description>
       <styleUrl>#isolated</styleUrl>
       <Point><coordinates>-104.6614,32.3577,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M1.3 — EASTERN TURKEY</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 10:48:07 UTC
 Magnitude: 1.3  Depth: 7.0 km
 Fault: 2km from Unknown (ON FAULT)</description>
@@ -2557,7 +1799,7 @@ Fault: 2km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M3.5 — PANAMA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 10:50:34 UTC
 Magnitude: 3.5  Depth: 10.0 km
 Fault: 5km from Unknown (ON FAULT)</description>
@@ -2566,7 +1808,7 @@ Fault: 5km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.78 — 17 km E of Naalehu, Hawaii</n>
-      <description>Network: MULTI
+      <description>Network: EMSC
 Time: 2026-12-25 10:51:12 UTC
 Magnitude: 1.78  Depth: 33.790000915527 km
 Fault: 13km from southwest rift zone (near fault)</description>
@@ -2575,7 +1817,7 @@ Fault: 13km from southwest rift zone (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.9 — TARAPACA, CHILE</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 10:54:05 UTC
 Magnitude: 2.9  Depth: 115.8 km
 Fault: 38km from Falla Sama-Calientes (near fault)</description>
@@ -2584,7 +1826,7 @@ Fault: 38km from Falla Sama-Calientes (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M0.95 — 8 km WNW of Cobb, CA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 10:55:10 UTC
 Magnitude: 0.95  Depth: 2.0499999523163 km
 Fault: 5km from Collayami 2011 CFM (ON FAULT)</description>
@@ -2611,7 +1853,7 @@ Fault: 15km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.09 — 13 km WNW of Calipatria, CA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 10:58:59 UTC
 Magnitude: 1.09  Depth: 2.09 km
 Fault: 3km from Brawley (Seismic Zone) alt 1 (ON FAULT)</description>
@@ -2620,7 +1862,7 @@ Fault: 3km from Brawley (Seismic Zone) alt 1 (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.3 — 48 km W of Anchor Point, Alaska</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 10:59:55 UTC
 Magnitude: 2.3  Depth: 98.2 km
 Fault: 89km from Unknown (fault zone)</description>
@@ -2629,7 +1871,7 @@ Fault: 89km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M3.6 — VERACRUZ, MEXICO</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 11:00:15 UTC
 Magnitude: 3.6  Depth: 155.0 km
 Fault: 55km from Unknown (fault zone)</description>
@@ -2638,7 +1880,7 @@ Fault: 55km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M1.1 — EASTERN TURKEY</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 11:02:51 UTC
 Magnitude: 1.1  Depth: 7.0 km
 Fault: 11km from Unknown (near fault)</description>
@@ -2646,17 +1888,17 @@ Fault: 11km from Unknown (near fault)</description>
       <Point><coordinates>42.0662,40.8995,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M2.41 — 1 km SSE of Rowland Heights, CA</n>
-      <description>Network: USGS
+      <n>M2.4 — GREATER LOS ANGELES AREA, CALIF.</n>
+      <description>Network: EMSC
 Time: 2026-12-25 11:03:34 UTC
-Magnitude: 2.41  Depth: 8.39 km
+Magnitude: 2.4  Depth: 8.4 km
 Fault: 3km from Whittier alt 1 (ON FAULT)</description>
       <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-117.90333,33.96983,0</coordinates></Point>
+      <Point><coordinates>-117.9033,33.9698,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M2.5 — SAN JUAN, ARGENTINA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 11:05:10 UTC
 Magnitude: 2.5  Depth: 10.0 km
 Fault: 29km from Sistema de fallas El Tigre (near fault)</description>
@@ -2665,7 +1907,7 @@ Fault: 29km from Sistema de fallas El Tigre (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.3 — 9 km WNW of The Geysers, CA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 11:08:56 UTC
 Magnitude: 1.3  Depth: 2.2999999523163 km
 Fault: 8km from Maacama 2011 CFM (ON FAULT)</description>
@@ -2683,7 +1925,7 @@ Fault: 42km from Palanan-Dinapigue (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.7 — SAN JUAN, ARGENTINA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 11:26:44 UTC
 Magnitude: 2.7  Depth: 112.0 km
 Fault: 35km from Sistema de fallas El Tigre (near fault)</description>
@@ -2692,7 +1934,7 @@ Fault: 35km from Sistema de fallas El Tigre (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.2 — 60 km NE of Ouzinkie, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 11:28:01 UTC
 Magnitude: 2.2  Depth: 0.2 km
 Fault: 37km from Unknown (near fault)</description>
@@ -2701,7 +1943,7 @@ Fault: 37km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.7 — TARAPACA, CHILE</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 11:35:27 UTC
 Magnitude: 2.7  Depth: 111.8 km
 Fault: 59km from Chuculay 3 (fault zone)</description>
@@ -2710,7 +1952,7 @@ Fault: 59km from Chuculay 3 (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M4.0 — GUERRERO, MEXICO</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 11:42:47 UTC
 Magnitude: 4.0  Depth: 50.6 km
 Fault: 73km from Unknown (fault zone)</description>
@@ -2719,7 +1961,7 @@ Fault: 73km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M1.24 — 1 km WSW of Borrego Springs, CA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 11:43:25 UTC
 Magnitude: 1.24  Depth: 10.16 km
 Fault: 8km from San Jacinto (Coyote Creek) (ON FAULT)</description>
@@ -2737,7 +1979,7 @@ Fault: 5km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.9 — TARAPACA, CHILE</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 11:44:46 UTC
 Magnitude: 2.9  Depth: 103.8 km
 Fault: 65km from Atajaña (fault zone)</description>
@@ -2746,7 +1988,7 @@ Fault: 65km from Atajaña (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M5.0 — SOUTH SANDWICH ISLANDS REGION</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 11:45:56 UTC
 Magnitude: 5.0  Depth: 113.0 km
 Fault: 107km from Unknown (fault zone)</description>
@@ -2764,7 +2006,7 @@ Fault: 29km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.54 — 1 km SSW of Redwood Valley, CA</n>
-      <description>Network: MULTI
+      <description>Network: EMSC
 Time: 2026-12-25 11:51:42 UTC
 Magnitude: 1.54  Depth: 6.6199998855591 km
 Fault: 2km from Maacama 2011 CFM (ON FAULT)</description>
@@ -2782,7 +2024,7 @@ Fault: 14km from Pu'u Mo'o section (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.7 — SALTA, ARGENTINA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 11:58:26 UTC
 Magnitude: 2.7  Depth: 205.2 km
 Fault: 211km from Grupo de fallas Medeiros (inter-fault)</description>
@@ -2809,7 +2051,7 @@ Fault: 24km from Middle America Trench megathrust (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M3.4 — south of Alaska</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 12:02:44 UTC
 Magnitude: 3.4  Depth: 20.0 km
 Fault: 147km from Unknown (fault zone)</description>
@@ -2818,7 +2060,7 @@ Fault: 147km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M1.2 — EASTERN TURKEY</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 12:03:07 UTC
 Magnitude: 1.2  Depth: 7.0 km
 Fault: 32km from Unknown (near fault)</description>
@@ -2827,7 +2069,7 @@ Fault: 32km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.2 — WESTERN TURKEY</n>
-      <description>Network: MULTI
+      <description>Network: EMSC
 Time: 2026-12-25 12:03:07 UTC
 Magnitude: 1.2  Depth: 7.0 km
 Fault: 7km from Unknown (ON FAULT)</description>
@@ -2836,7 +2078,7 @@ Fault: 7km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.1 — 61 km S of Glacier View, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 12:03:12 UTC
 Magnitude: 1.1  Depth: 1.7 km
 Fault: 62km from East section (fault zone)</description>
@@ -2845,7 +2087,7 @@ Fault: 62km from East section (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M0.78 — 1 km SE of Tustin, CA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 12:03:57 UTC
 Magnitude: 0.78  Depth: 12.48 km
 Fault: 6km from San Joaquin Hills (ON FAULT)</description>
@@ -2854,7 +2096,7 @@ Fault: 6km from San Joaquin Hills (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M3.7 — ROMANIA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 12:12:10 UTC
 Magnitude: 3.7  Depth: 67.2 km
 Fault: 154km from Unknown (inter-fault)</description>
@@ -2863,7 +2105,7 @@ Fault: 154km from Unknown (inter-fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.4 — 54 km ENE of Pedro Bay, Alaska</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 12:27:49 UTC
 Magnitude: 2.4  Depth: 134.9 km
 Fault: 53km from Unknown (fault zone)</description>
@@ -2872,7 +2114,7 @@ Fault: 53km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M0.64 — 15 km ENE of Borrego Springs, CA</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 12:30:03 UTC
 Magnitude: 0.64  Depth: 11.09 km
 Fault: 2km from San Jacinto (Clark) rev (ON FAULT)</description>
@@ -2881,7 +2123,7 @@ Fault: 2km from San Jacinto (Clark) rev (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.8 — EASTERN TURKEY</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 12:31:00 UTC
 Magnitude: 2.8  Depth: 8.7 km
 Fault: 7km from Unknown (ON FAULT)</description>
@@ -2890,7 +2132,7 @@ Fault: 7km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.5 — OFFSHORE MAULE, CHILE</n>
-      <description>Network: MULTI
+      <description>Network: EMSC
 Time: 2026-12-25 12:36:43 UTC
 Magnitude: 2.5  Depth: 7.8 km
 Fault: 69km from Unknown (fault zone)</description>
@@ -2899,7 +2141,7 @@ Fault: 69km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M3.9 — OFF COAST OF COSTA RICA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 12:38:24 UTC
 Magnitude: 3.9  Depth: 10.0 km
 Fault: 31km from Middle America Trench megathrust (near fault)</description>
@@ -2917,7 +2159,7 @@ Fault: 16km from East Negros Fault North (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.2 — EASTERN TURKEY</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 12:48:19 UTC
 Magnitude: 1.2  Depth: 7.0 km
 Fault: 4km from Unknown (ON FAULT)</description>
@@ -2926,7 +2168,7 @@ Fault: 4km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.3 — 3 km ENE of Vincent, CA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 12:49:12 UTC
 Magnitude: 1.3  Depth: 8.63 km
 Fault: 3km from San Andreas (Mojave S) (ON FAULT)</description>
@@ -2944,7 +2186,7 @@ Fault: 13km from Hitoyoshi (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M3.5 — PANAMA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 12:51:04 UTC
 Magnitude: 3.5  Depth: 10.0 km
 Fault: 8km from Azuero Fault (ON FAULT)</description>
@@ -2953,7 +2195,7 @@ Fault: 8km from Azuero Fault (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M0.7 — 7 km NW of The Geysers, CA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 12:56:15 UTC
 Magnitude: 0.7  Depth: 3.0199999809265 km
 Fault: 6km from Collayami 2011 CFM (ON FAULT)</description>
@@ -2971,7 +2213,7 @@ Fault: 57km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M1.7 — WESTERN TURKEY</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 12:59:10 UTC
 Magnitude: 1.7  Depth: 7.0 km
 Fault: 5km from Unknown (ON FAULT)</description>
@@ -2980,7 +2222,7 @@ Fault: 5km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.1 — 57 km E of Pedro Bay, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 13:02:25 UTC
 Magnitude: 2.1  Depth: 129.7 km
 Fault: 69km from Unknown (fault zone)</description>
@@ -2989,7 +2231,7 @@ Fault: 69km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M2.0 — SPAIN</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 13:03:31 UTC
 Magnitude: 2.0  Depth: 0.0 km
 Fault: 1km from Unknown (ON FAULT)</description>
@@ -2997,13 +2239,13 @@ Fault: 1km from Unknown (ON FAULT)</description>
       <Point><coordinates>-3.6825,37.047,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M2.1 — 10 km NW of The Geysers, CA</n>
-      <description>Network: MULTI
+      <n>M2.1 — NORTHERN CALIFORNIA</n>
+      <description>Network: EMSC
 Time: 2026-12-25 13:12:17 UTC
-Magnitude: 2.1  Depth: 1.8999999761581 km
+Magnitude: 2.1  Depth: 1.9 km
 Fault: 7km from Collayami 2011 CFM (ON FAULT)</description>
       <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-122.83683013916,38.840167999268,0</coordinates></Point>
+      <Point><coordinates>-122.8368,38.8402,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M3.0 — OFF COAST OF COSTA RICA</n>
@@ -3016,7 +2258,7 @@ Fault: 13km from Middle America Trench megathrust (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M3.4 — Rat Islands, Aleutian Islands, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 13:15:57 UTC
 Magnitude: 3.4  Depth: 10.0 km
 Fault: 119km from Unknown (fault zone)</description>
@@ -3025,7 +2267,7 @@ Fault: 119km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M1.2 — SWITZERLAND</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 13:21:42 UTC
 Magnitude: 1.2  Depth: 4.7 km
 Fault: 9km from Unknown (ON FAULT)</description>
@@ -3034,7 +2276,7 @@ Fault: 9km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.9 — PYRENEES</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 13:24:48 UTC
 Magnitude: 1.9  Depth: 0.0 km
 Fault: 2km from Unknown (ON FAULT)</description>
@@ -3052,7 +2294,7 @@ Fault: 6km from Collayami 2011 CFM (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.3 — 34 km W of Anchor Point, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 13:29:10 UTC
 Magnitude: 1.3  Depth: 5.0 km
 Fault: 95km from Unknown (fault zone)</description>
@@ -3070,7 +2312,7 @@ Fault: 6km from Collayami 2011 CFM (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.6 — ANTOFAGASTA, CHILE</n>
-      <description>Network: MULTI
+      <description>Network: EMSC
 Time: 2026-12-25 13:42:18 UTC
 Magnitude: 2.6  Depth: 223.8 km
 Fault: 233km from Grupo de fallas Medeiros (inter-fault)</description>
@@ -3088,7 +2330,7 @@ Fault: 146km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M2.9 — EASTERN TURKEY</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 13:45:12 UTC
 Magnitude: 2.9  Depth: 7.1 km
 Fault: 7km from Unknown (ON FAULT)</description>
@@ -3097,7 +2339,7 @@ Fault: 7km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M4.0 — OFF COAST OF OAXACA, MEXICO</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 13:46:27 UTC
 Magnitude: 4.0  Depth: 16.6 km
 Fault: 22km from Middle America Trench megathrust (near fault)</description>
@@ -3106,7 +2348,7 @@ Fault: 22km from Middle America Trench megathrust (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.7 — EASTERN TURKEY</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 14:00:15 UTC
 Magnitude: 1.7  Depth: 7.0 km
 Fault: 1km from Unknown (ON FAULT)</description>
@@ -3124,7 +2366,7 @@ Fault: 7km from Maacama 2011 CFM (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M3.3 — OFF COAST OF CENTRAL AMERICA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 14:01:00 UTC
 Magnitude: 3.3  Depth: 34.0 km
 Fault: 82km from Unknown (fault zone)</description>
@@ -3132,22 +2374,13 @@ Fault: 82km from Unknown (fault zone)</description>
       <Point><coordinates>-83.7951,6.0598,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M1.1 — SWITZERLAND</n>
-      <description>Network: USGS
-Time: 2026-12-25 14:02:47 UTC
-Magnitude: 1.1  Depth: 4.2 km
-Fault: 9km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>7.3338,46.3178,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M2.3 — ISLAND OF HAWAII, HAWAII</n>
-      <description>Network: USGS
+      <n>M2.31 — 2 km WNW of Pāhala, Hawaii</n>
+      <description>Network: EMSC
 Time: 2026-12-25 14:08:01 UTC
-Magnitude: 2.3  Depth: 31.2 km
+Magnitude: 2.31  Depth: 31.25 km
 Fault: 1km from Unknown (ON FAULT)</description>
       <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-155.5005,19.21,0</coordinates></Point>
+      <Point><coordinates>-155.50050354004,19.209999084473,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M1.5 — WESTERN TURKEY</n>
@@ -3178,7 +2411,7 @@ Fault: 7km from Maacama 2011 CFM (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.3 — CENTRAL TURKEY</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 14:21:43 UTC
 Magnitude: 2.3  Depth: 7.0 km
 Fault: 4km from Unknown (ON FAULT)</description>
@@ -3196,7 +2429,7 @@ Fault: 65km from Middle America Trench megathrust (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M2.0 — 30 km NNW of Valdez, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 14:28:23 UTC
 Magnitude: 2.0  Depth: 20.9 km
 Fault: 77km from East section (fault zone)</description>
@@ -3214,7 +2447,7 @@ Fault: 168km from Unknown (inter-fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.6 — OFFSHORE COQUIMBO, CHILE</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 14:32:40 UTC
 Magnitude: 2.6  Depth: 41.3 km
 Fault: 76km from Unknown (fault zone)</description>
@@ -3223,7 +2456,7 @@ Fault: 76km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M1.3 — WESTERN TURKEY</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 14:32:54 UTC
 Magnitude: 1.3  Depth: 12.0 km
 Fault: 4km from Unknown (ON FAULT)</description>
@@ -3232,21 +2465,12 @@ Fault: 4km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.5 — 95 km NW of Aleneva, Alaska</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 14:34:18 UTC
 Magnitude: 1.5  Depth: 10.6 km
 Fault: 160km from Unknown (inter-fault)</description>
       <styleUrl>#isolated</styleUrl>
       <Point><coordinates>-154.197,58.583,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.0 — SWITZERLAND</n>
-      <description>Network: EMSC
-Time: 2026-12-25 14:41:52 UTC
-Magnitude: 1.0  Depth: 4.1 km
-Fault: 8km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>7.3363,46.3167,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M4.5 — 74 km E of Kyzyl-Eshme, Kyrgyzstan</n>
@@ -3259,7 +2483,7 @@ Fault: 4km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.0 — EASTERN TURKEY</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 14:47:42 UTC
 Magnitude: 1.0  Depth: 5.2 km
 Fault: 0km from Unknown (ON FAULT)</description>
@@ -3394,7 +2618,7 @@ Fault: 6km from Collayami 2011 CFM (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.6 — 112 km E of Chignik, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 15:22:38 UTC
 Magnitude: 2.6  Depth: 16.3 km
 Fault: 160km from Unknown (inter-fault)</description>
@@ -3403,7 +2627,7 @@ Fault: 160km from Unknown (inter-fault)</description>
     </Placemark>
     <Placemark>
       <n>M3.6 — OFFSHORE EL SALVADOR</n>
-      <description>Network: MULTI
+      <description>Network: EMSC
 Time: 2026-12-25 15:23:58 UTC
 Magnitude: 3.6  Depth: 24.0 km
 Fault: 80km from Cosiguina Fault (fault zone)</description>
@@ -3411,40 +2635,13 @@ Fault: 80km from Cosiguina Fault (fault zone)</description>
       <Point><coordinates>-88.16,12.468,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M1.4 — SWITZERLAND</n>
-      <description>Network: USGS
-Time: 2026-12-25 15:24:16 UTC
-Magnitude: 1.4  Depth: 4.3 km
-Fault: 9km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>7.332,46.3196,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M1.93 — 4 km SSW of Anderson Springs, CA</n>
-      <description>Network: EMSC
-Time: 2026-12-25 15:26:18 UTC
-Magnitude: 1.93  Depth: 2.1199998855591 km
-Fault: 6km from Collayami 2011 CFM (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-122.71366882324,38.747165679932,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
       <n>M1.1 — SWITZERLAND</n>
       <description>Network: EMSC
-Time: 2026-12-25 15:36:38 UTC
-Magnitude: 1.1  Depth: 4.5 km
+Time: 2026-12-25 15:24:16 UTC
+Magnitude: 1.1  Depth: 4.7 km
 Fault: 9km from Unknown (ON FAULT)</description>
       <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>7.3344,46.3204,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <n>M0.72 — 3 km NNW of The Geysers, CA</n>
-      <description>Network: USGS
-Time: 2026-12-25 15:36:44 UTC
-Magnitude: 0.72  Depth: 1.3600000143051 km
-Fault: 5km from Collayami 2011 CFM (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-122.77333068848,38.799667358398,0</coordinates></Point>
+      <Point><coordinates>7.3329,46.3196,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M3.1 — COSTA RICA</n>
@@ -3465,15 +2662,6 @@ Fault: 116km from Chuculay 3 (fault zone)</description>
       <Point><coordinates>-68.65,-21.54,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M1.1 — SWITZERLAND</n>
-      <description>Network: EMSC
-Time: 2026-12-25 15:46:18 UTC
-Magnitude: 1.1  Depth: 4.5 km
-Fault: 9km from Unknown (ON FAULT)</description>
-      <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>7.332,46.3211,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
       <n>M4.0 — 37 km E of Yakutat, Alaska</n>
       <description>Network: EMSC
 Time: 2026-12-25 15:46:36 UTC
@@ -3484,7 +2672,7 @@ Fault: 7km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.2 — WESTERN TURKEY</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 15:48:15 UTC
 Magnitude: 2.2  Depth: 7.1 km
 Fault: 5km from Unknown (ON FAULT)</description>
@@ -3492,17 +2680,17 @@ Fault: 5km from Unknown (ON FAULT)</description>
       <Point><coordinates>31.788,40.1622,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M1.3 — SWITZERLAND</n>
+      <n>M1.1 — SWITZERLAND</n>
       <description>Network: USGS
 Time: 2026-12-25 15:52:55 UTC
-Magnitude: 1.3  Depth: 4.5 km
+Magnitude: 1.1  Depth: 4.8 km
 Fault: 9km from Unknown (ON FAULT)</description>
       <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>7.3343,46.3201,0</coordinates></Point>
+      <Point><coordinates>7.3331,46.3197,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M4.0 — 3 km N of Gugeşti, Romania</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 15:53:11 UTC
 Magnitude: 4.0  Depth: 10.0 km
 Fault: 144km from Unknown (fault zone)</description>
@@ -3520,7 +2708,7 @@ Fault: 6km from Falla Purgatorio (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M3.7 — 41 km E of Yakutat, Alaska</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 15:57:04 UTC
 Magnitude: 3.7  Depth: 11.0 km
 Fault: 11km from Unknown (near fault)</description>
@@ -3529,7 +2717,7 @@ Fault: 11km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M0.19 — 10 km NW of The Geysers, CA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 16:02:29 UTC
 Magnitude: 0.19  Depth: 1.2400000095367 km
 Fault: 7km from Collayami 2011 CFM (ON FAULT)</description>
@@ -3699,13 +2887,13 @@ Fault: 6km from Unknown (ON FAULT)</description>
       <Point><coordinates>43.7219,38.9839,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M2.9 — SAN FRANCISCO BAY AREA, CALIF.</n>
+      <n>M2.8 — SAN FRANCISCO BAY AREA, CALIF.</n>
       <description>Network: EMSC
 Time: 2026-12-25 16:53:39 UTC
-Magnitude: 2.9  Depth: 8.6 km
-Fault: 0km from Mount Diablo Thrust North CFM (ON FAULT)</description>
+Magnitude: 2.8  Depth: 10.0 km
+Fault: 2km from Calaveras (No) 2011 CFM (ON FAULT)</description>
       <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-121.9502,37.7962,0</coordinates></Point>
+      <Point><coordinates>-121.9877,37.7471,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M3.6 — SAN JUAN, ARGENTINA</n>
@@ -3727,7 +2915,7 @@ Fault: 5km from Susitna section (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M3.4 — SULAWESI, INDONESIA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 17:01:20 UTC
 Magnitude: 3.4  Depth: 58.0 km
 Fault: 47km from Unknown (near fault)</description>
@@ -3745,7 +2933,7 @@ Fault: 3km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.5 — ROMANIA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 17:03:57 UTC
 Magnitude: 2.5  Depth: 14.6 km
 Fault: 145km from Unknown (fault zone)</description>
@@ -3762,6 +2950,15 @@ Fault: 6km from Greenville (No) 2011 CFM (ON FAULT)</description>
       <Point><coordinates>-121.6943359375,37.786998748779,0</coordinates></Point>
     </Placemark>
     <Placemark>
+      <n>M3.7 — NIAS REGION, INDONESIA</n>
+      <description>Network: MULTI
+Time: 2026-12-25 17:08:57 UTC
+Magnitude: 3.7  Depth: 14.0 km
+Fault: 22km from Unknown (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>96.58,0.49,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
       <n>M1.1 — WESTERN TURKEY</n>
       <description>Network: EMSC
 Time: 2026-12-25 17:10:24 UTC
@@ -3772,7 +2969,7 @@ Fault: 5km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.29 — 15 km SE of Arvin, CA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 17:11:38 UTC
 Magnitude: 1.29  Depth: 4.88 km
 Fault: 9km from White Wolf (ON FAULT)</description>
@@ -3781,7 +2978,7 @@ Fault: 9km from White Wolf (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M3.0 — FLORES REGION, INDONESIA</n>
-      <description>Network: MULTI
+      <description>Network: EMSC
 Time: 2026-12-25 17:12:37 UTC
 Magnitude: 3.0  Depth: 10.0 km
 Fault: 40km from Unknown (near fault)</description>
@@ -3789,8 +2986,17 @@ Fault: 40km from Unknown (near fault)</description>
       <Point><coordinates>121.53,-8.38,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M2.0 — ISLAND OF HAWAII, HAWAII</n>
+      <n>M3.7 — NEAR COAST OF NICARAGUA</n>
       <description>Network: EMSC
+Time: 2026-12-25 17:13:17 UTC
+Magnitude: 3.7  Depth: 20.0 km
+Fault: 60km from Middle America Trench megathrust (fault zone)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-86.637,11.033,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.0 — ISLAND OF HAWAII, HAWAII</n>
+      <description>Network: MULTI
 Time: 2026-12-25 17:13:26 UTC
 Magnitude: 2.0  Depth: 30.1 km
 Fault: 0km from Unknown (ON FAULT)</description>
@@ -3799,7 +3005,7 @@ Fault: 0km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.6 — KENAI PENINSULA, ALASKA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 17:13:30 UTC
 Magnitude: 2.6  Depth: 70.9 km
 Fault: 49km from Unknown (near fault)</description>
@@ -3844,7 +3050,7 @@ Fault: 26km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.02 — 8 km SW of Pinon Hills, CA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 17:24:55 UTC
 Magnitude: 2.02  Depth: 5.65 km
 Fault: 0km from San Andreas (Mojave S) (ON FAULT)</description>
@@ -3862,7 +3068,7 @@ Fault: 0km from Mount Diablo Thrust North CFM (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M0.51 — 9 km WNW of Wrightwood, CA</n>
-      <description>Network: MULTI
+      <description>Network: EMSC
 Time: 2026-12-25 17:31:21 UTC
 Magnitude: 0.51  Depth: 7.99 km
 Fault: 0km from San Andreas (Mojave S) (ON FAULT)</description>
@@ -3871,7 +3077,7 @@ Fault: 0km from San Andreas (Mojave S) (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M0.96 — 14 km SSW of Searles Valley, CA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 17:34:19 UTC
 Magnitude: 0.96  Depth: 4.17 km
 Fault: 16km from Little Lake (near fault)</description>
@@ -3889,7 +3095,7 @@ Fault: 0km from San Andreas (Mojave S) (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M3.9 — OFF COAST OF CENTRAL AMERICA</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 17:38:49 UTC
 Magnitude: 3.9  Depth: 14.0 km
 Fault: 369km from Unknown (inter-fault)</description>
@@ -3898,7 +3104,7 @@ Fault: 369km from Unknown (inter-fault)</description>
     </Placemark>
     <Placemark>
       <n>M3.5 — FLORES SEA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 17:38:53 UTC
 Magnitude: 3.5  Depth: 10.0 km
 Fault: 24km from Unknown (near fault)</description>
@@ -3907,7 +3113,7 @@ Fault: 24km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M3.1 — MINDANAO, PHILIPPINES</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 17:40:42 UTC
 Magnitude: 3.1  Depth: 23.0 km
 Fault: 33km from Unknown (near fault)</description>
@@ -3915,7 +3121,7 @@ Fault: 33km from Unknown (near fault)</description>
       <Point><coordinates>126.64,5.5,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M2.5 — WESTERN TEXAS</n>
+      <n>M2.5 — 22 km SW of Jal, New Mexico</n>
       <description>Network: USGS
 Time: 2026-12-25 17:42:06 UTC
 Magnitude: 2.5  Depth: 5.0 km
@@ -3925,7 +3131,7 @@ Fault: 141km from West Delaware Mountains fault zone (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M0.75 — 2 km NNW of The Geysers, CA</n>
-      <description>Network: MULTI
+      <description>Network: EMSC
 Time: 2026-12-25 17:44:11 UTC
 Magnitude: 0.75  Depth: 0.9200000166893 km
 Fault: 5km from Collayami 2011 CFM (ON FAULT)</description>
@@ -3943,7 +3149,7 @@ Fault: unavailable</description>
     </Placemark>
     <Placemark>
       <n>M1.5 — 101 km E of Lime Village, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 17:53:51 UTC
 Magnitude: 1.5  Depth: 39.5 km
 Fault: 77km from Unknown (fault zone)</description>
@@ -3961,7 +3167,7 @@ Fault: 1km from San Jacinto (San Bernardino) (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M3.7 — EASTERN XIZANG</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 17:55:58 UTC
 Magnitude: 3.7  Depth: 107.0 km
 Fault: 30km from Unknown (near fault)</description>
@@ -3988,7 +3194,7 @@ Fault: 22km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.11 — 10 km SSW of Ridgemark, CA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 18:10:33 UTC
 Magnitude: 1.11  Depth: 5.4699997901917 km
 Fault: 3km from San Andreas (Creeping Section) 2011 CFM (ON FAULT)</description>
@@ -4006,7 +3212,7 @@ Fault: 3km from Tauranga Trough East 3 (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.1 — EASTERN TURKEY</n>
-      <description>Network: USGS
+      <description>Network: MULTI
 Time: 2026-12-25 18:12:19 UTC
 Magnitude: 1.1  Depth: 18.2 km
 Fault: 3km from Unknown (ON FAULT)</description>
@@ -4021,6 +3227,15 @@ Magnitude: 2.9  Depth: 10.0 km
 Fault: 16km from Unknown (near fault)</description>
       <styleUrl>#isolated</styleUrl>
       <Point><coordinates>99.78,0.71,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M4.0 — GUATEMALA</n>
+      <description>Network: USGS
+Time: 2026-12-25 18:16:33 UTC
+Magnitude: 4.0  Depth: 28.0 km
+Fault: 81km from Tononicapan Fault (fault zone)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-91.552,14.053,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M4.0 — VIRGIN ISLANDS REGION</n>
@@ -4042,7 +3257,7 @@ Fault: 56km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M3.0 — PHILIPPINE ISLANDS REGION</n>
-      <description>Network: MULTI
+      <description>Network: EMSC
 Time: 2026-12-25 18:22:20 UTC
 Magnitude: 3.0  Depth: 10.0 km
 Fault: 31km from Unknown (near fault)</description>
@@ -4060,7 +3275,7 @@ Fault: 43km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.7 — ANTOFAGASTA, CHILE</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 18:25:48 UTC
 Magnitude: 2.7  Depth: 106.4 km
 Fault: 114km from de Atacama segmento Salar del Carmen? (fault zone)</description>
@@ -4087,7 +3302,7 @@ Fault: 0km from Pu'u Mo'o section (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.7 — VIRGIN ISLANDS REGION</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 18:43:51 UTC
 Magnitude: 2.7  Depth: 96.8 km
 Fault: 55km from Sombrero Fault (fault zone)</description>
@@ -4114,7 +3329,7 @@ Fault: 9km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.1 — WESTERN TURKEY</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 18:46:42 UTC
 Magnitude: 1.1  Depth: 11.6 km
 Fault: 9km from Unknown (ON FAULT)</description>
@@ -4132,7 +3347,7 @@ Fault: 4km from Collayami 2011 CFM (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.0 — NORTHERN ITALY</n>
-      <description>Network: MULTI
+      <description>Network: EMSC
 Time: 2026-12-25 18:59:17 UTC
 Magnitude: 2.0  Depth: 8.0 km
 Fault: 58km from Unknown (fault zone)</description>
@@ -4159,7 +3374,7 @@ Fault: 25km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M0.39 — 8 km WNW of Cobb, CA</n>
-      <description>Network: MULTI
+      <description>Network: USGS
 Time: 2026-12-25 19:12:26 UTC
 Magnitude: 0.39  Depth: 2.079999923706 km
 Fault: 5km from Collayami 2011 CFM (ON FAULT)</description>
@@ -4168,7 +3383,7 @@ Fault: 5km from Collayami 2011 CFM (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.9 — OFFSHORE VALPARAISO, CHILE</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 19:14:27 UTC
 Magnitude: 2.9  Depth: 31.2 km
 Fault: 80km from Unknown (fault zone)</description>
@@ -4176,22 +3391,22 @@ Fault: 80km from Unknown (fault zone)</description>
       <Point><coordinates>-71.69,-32.59,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M3.1 — ROMANIA</n>
+      <n>M3.7 — ROMANIA</n>
       <description>Network: EMSC
 Time: 2026-12-25 19:14:27 UTC
-Magnitude: 3.1  Depth: 16.6 km
+Magnitude: 3.7  Depth: 16.6 km
 Fault: 141km from Unknown (fault zone)</description>
       <styleUrl>#isolated</styleUrl>
       <Point><coordinates>27.1003,45.573,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M3.4 — PUERTO RICO REGION</n>
+      <n>M3.42 — 113 km NNE of Vieques, Puerto Rico</n>
       <description>Network: USGS
 Time: 2026-12-25 19:15:47 UTC
-Magnitude: 3.4  Depth: 41.9 km
+Magnitude: 3.42  Depth: 41.91 km
 Fault: 3km from Bowin Fault (ON FAULT)</description>
       <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-65.5163,19.4068,0</coordinates></Point>
+      <Point><coordinates>-65.516333333333,19.406833333333,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M2.8 — FLORES SEA</n>
@@ -4204,7 +3419,7 @@ Fault: 6km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.1 — SPAIN</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 19:19:39 UTC
 Magnitude: 2.1  Depth: 0.2 km
 Fault: 20km from Unknown (near fault)</description>
@@ -4221,8 +3436,17 @@ Fault: 35km from Unknown (near fault)</description>
       <Point><coordinates>-92.691,13.923,0</coordinates></Point>
     </Placemark>
     <Placemark>
+      <n>M4.1 — 95 km W of El Aguilar, Argentina</n>
+      <description>Network: MULTI
+Time: 2026-12-25 19:23:43 UTC
+Magnitude: 4.1  Depth: 205.525 km
+Fault: 203km from Grupo de fallas Medeiros (inter-fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-66.614,-23.2388,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
       <n>M0.31 — 15 km N of Warner Springs, CA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 19:24:39 UTC
 Magnitude: 0.31  Depth: 6.85 km
 Fault: 10km from San Jacinto (Coyote Creek) (near fault)</description>
@@ -4231,7 +3455,7 @@ Fault: 10km from San Jacinto (Coyote Creek) (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.7 — CENTRAL ALASKA</n>
-      <description>Network: MULTI
+      <description>Network: EMSC
 Time: 2026-12-25 19:29:48 UTC
 Magnitude: 2.7  Depth: 2.5 km
 Fault: 4km from Unknown (ON FAULT)</description>
@@ -4249,7 +3473,7 @@ Fault: 18km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.0 — WESTERN TURKEY</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 19:36:06 UTC
 Magnitude: 1.0  Depth: 7.0 km
 Fault: 0km from Unknown (ON FAULT)</description>
@@ -4267,7 +3491,7 @@ Fault: 8km from Death Valley (No) (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.6 — FLORES SEA</n>
-      <description>Network: USGS
+      <description>Network: MULTI
 Time: 2026-12-25 19:44:50 UTC
 Magnitude: 2.6  Depth: 14.0 km
 Fault: 17km from Unknown (near fault)</description>
@@ -4276,7 +3500,7 @@ Fault: 17km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.83 — 6 km WSW of Manhattan Beach, CA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 19:45:56 UTC
 Magnitude: 1.83  Depth: 11.46 km
 Fault: 0km from Compton (ON FAULT)</description>
@@ -4285,7 +3509,7 @@ Fault: 0km from Compton (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.6 — CENTRAL TURKEY</n>
-      <description>Network: MULTI
+      <description>Network: USGS
 Time: 2026-12-25 19:45:58 UTC
 Magnitude: 1.6  Depth: 7.0 km
 Fault: 7km from Unknown (ON FAULT)</description>
@@ -4294,7 +3518,7 @@ Fault: 7km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.6 — ANTOFAGASTA, CHILE</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 19:47:08 UTC
 Magnitude: 2.6  Depth: 107.3 km
 Fault: 106km from Chuculay 3 (fault zone)</description>
@@ -4320,13 +3544,13 @@ Fault: 37km from Falla Sama-Calientes (near fault)</description>
       <Point><coordinates>-69.64,-18.16,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M2.52 — 9 km ENE of Honaunau-Napoopoo, Hawaii</n>
+      <n>M2.5 — ISLAND OF HAWAII, HAWAII</n>
       <description>Network: USGS
 Time: 2026-12-25 19:59:57 UTC
-Magnitude: 2.52  Depth: -2.420000076294 km
+Magnitude: 2.5  Depth: -2.4 km
 Fault: 10km from Unknown (ON FAULT)</description>
       <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-155.78067016602,19.481832504273,0</coordinates></Point>
+      <Point><coordinates>-155.7807,19.4818,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M2.7 — MOLUCCA SEA</n>
@@ -4339,7 +3563,7 @@ Fault: 13km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.19 — 1 km E of Jobos, Puerto Rico</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 20:04:23 UTC
 Magnitude: 2.19  Depth: 14.84 km
 Fault: 20km from Unknown (near fault)</description>
@@ -4348,7 +3572,7 @@ Fault: 20km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.5 — EASTERN TURKEY</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 20:04:57 UTC
 Magnitude: 1.5  Depth: 17.2 km
 Fault: 6km from Unknown (ON FAULT)</description>
@@ -4366,7 +3590,7 @@ Fault: 2km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M3.0 — ANTOFAGASTA, CHILE</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 20:08:33 UTC
 Magnitude: 3.0  Depth: 269.3 km
 Fault: 247km from Grupo de fallas Medeiros (inter-fault)</description>
@@ -4383,17 +3607,17 @@ Fault: 16km from Unknown (near fault)</description>
       <Point><coordinates>36.2565,37.8707,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M4.6 — BANDA SEA</n>
-      <description>Network: MULTI
+      <n>M4.3 — 288 km WSW of Tual, Indonesia</n>
+      <description>Network: USGS
 Time: 2026-12-25 20:19:18 UTC
-Magnitude: 4.6  Depth: 51.7 km
+Magnitude: 4.3  Depth: 51.721 km
 Fault: 20km from Unknown (near fault)</description>
       <styleUrl>#isolated</styleUrl>
       <Point><coordinates>130.3128,-6.5345,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <n>M1.3 — CENTRAL TURKEY</n>
-      <description>Network: USGS
+      <description>Network: MULTI
 Time: 2026-12-25 20:21:48 UTC
 Magnitude: 1.3  Depth: 20.9 km
 Fault: 3km from Unknown (ON FAULT)</description>
@@ -4402,7 +3626,7 @@ Fault: 3km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M3.9 — CELEBES SEA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 20:22:14 UTC
 Magnitude: 3.9  Depth: 10.0 km
 Fault: 31km from Unknown (near fault)</description>
@@ -4411,7 +3635,7 @@ Fault: 31km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.1 — 75 km S of Kokhanok, Alaska</n>
-      <description>Network: MULTI
+      <description>Network: USGS
 Time: 2026-12-25 20:27:07 UTC
 Magnitude: 2.1  Depth: 121.7 km
 Fault: 137km from Unknown (fault zone)</description>
@@ -4420,7 +3644,7 @@ Fault: 137km from Unknown (fault zone)</description>
     </Placemark>
     <Placemark>
       <n>M4.0 — SALTA, ARGENTINA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 20:28:02 UTC
 Magnitude: 4.0  Depth: 215.0 km
 Fault: 159km from Grupo de fallas Medeiros (inter-fault)</description>
@@ -4429,7 +3653,7 @@ Fault: 159km from Grupo de fallas Medeiros (inter-fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.2 — SWITZERLAND</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 20:30:17 UTC
 Magnitude: 1.2  Depth: 2.8 km
 Fault: 15km from Unknown (near fault)</description>
@@ -4446,8 +3670,17 @@ Fault: 22km from Unknown (near fault)</description>
       <Point><coordinates>120.34,-7.82,0</coordinates></Point>
     </Placemark>
     <Placemark>
+      <n>M3.5 — NEAR COAST OF NICARAGUA</n>
+      <description>Network: USGS
+Time: 2026-12-25 20:37:47 UTC
+Magnitude: 3.5  Depth: 22.0 km
+Fault: 78km from Unknown (fault zone)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-87.877,12.248,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
       <n>M1.74 — 8 km SSE of Pāhala, Hawaii</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 20:48:20 UTC
 Magnitude: 1.74  Depth: 26.110000610352 km
 Fault: 2km from southwest rift zone (ON FAULT)</description>
@@ -4456,7 +3689,7 @@ Fault: 2km from southwest rift zone (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M2.5 — OFFSHORE VALPARAISO, CHILE</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 20:48:47 UTC
 Magnitude: 2.5  Depth: 28.1 km
 Fault: 33km from Unknown (near fault)</description>
@@ -4465,7 +3698,7 @@ Fault: 33km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M3.4 — JUJUY, ARGENTINA</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 20:53:38 UTC
 Magnitude: 3.4  Depth: 204.5 km
 Fault: 190km from Grupo de fallas Medeiros (inter-fault)</description>
@@ -4474,7 +3707,7 @@ Fault: 190km from Grupo de fallas Medeiros (inter-fault)</description>
     </Placemark>
     <Placemark>
       <n>M2.2 — WESTERN TURKEY</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 20:59:33 UTC
 Magnitude: 2.2  Depth: 10.3 km
 Fault: 14km from Unknown (near fault)</description>
@@ -4492,7 +3725,7 @@ Fault: 9km from NUMBALA FAULT (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.6 — 58 km WSW of Cantwell, Alaska</n>
-      <description>Network: EMSC
+      <description>Network: MULTI
 Time: 2026-12-25 21:00:46 UTC
 Magnitude: 1.6  Depth: 89.6 km
 Fault: 11km from West Muldrow-Alsek section (near fault)</description>
@@ -4501,7 +3734,7 @@ Fault: 11km from West Muldrow-Alsek section (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.1 — WESTERN TURKEY</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 21:04:23 UTC
 Magnitude: 1.1  Depth: 6.3 km
 Fault: 1km from Unknown (ON FAULT)</description>
@@ -4510,7 +3743,7 @@ Fault: 1km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M3.3 — ARUNACHAL PRADESH, INDIA</n>
-      <description>Network: MULTI
+      <description>Network: USGS
 Time: 2026-12-25 21:06:09 UTC
 Magnitude: 3.3  Depth: 13.0 km
 Fault: 34km from Unknown (near fault)</description>
@@ -4519,7 +3752,7 @@ Fault: 34km from Unknown (near fault)</description>
     </Placemark>
     <Placemark>
       <n>M1.4 — EASTERN TURKEY</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 21:17:32 UTC
 Magnitude: 1.4  Depth: 7.1 km
 Fault: 1km from Unknown (ON FAULT)</description>
@@ -4528,7 +3761,7 @@ Fault: 1km from Unknown (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M1.1 — SWITZERLAND</n>
-      <description>Network: USGS
+      <description>Network: EMSC
 Time: 2026-12-25 21:23:57 UTC
 Magnitude: 1.1  Depth: 4.5 km
 Fault: 8km from Unknown (ON FAULT)</description>
@@ -4536,8 +3769,17 @@ Fault: 8km from Unknown (ON FAULT)</description>
       <Point><coordinates>7.3369,46.3168,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M1.61 — 7 km WSW of Manhattan Beach, CA</n>
+      <n>M4.4 — FIJI REGION</n>
       <description>Network: EMSC
+Time: 2026-12-25 21:24:15 UTC
+Magnitude: 4.4  Depth: 598.8 km
+Fault: 214km from Unknown (inter-fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-178.5141,-17.9279,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.61 — 7 km WSW of Manhattan Beach, CA</n>
+      <description>Network: USGS
 Time: 2026-12-25 21:24:40 UTC
 Magnitude: 1.61  Depth: 9.71 km
 Fault: 0km from Compton (ON FAULT)</description>
@@ -4546,7 +3788,7 @@ Fault: 0km from Compton (ON FAULT)</description>
     </Placemark>
     <Placemark>
       <n>M0.85 — 9 km WNW of Cobb, CA</n>
-      <description>Network: EMSC
+      <description>Network: USGS
 Time: 2026-12-25 21:30:17 UTC
 Magnitude: 0.85  Depth: 1.9500000476837 km
 Fault: 5km from Collayami 2011 CFM (ON FAULT)</description>
@@ -4554,13 +3796,688 @@ Fault: 5km from Collayami 2011 CFM (ON FAULT)</description>
       <Point><coordinates>-122.81783294678,38.848667144775,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <n>M3.9 — ATACAMA, CHILE</n>
-      <description>Network: EMSC
+      <n>M4.0 — ATACAMA, CHILE</n>
+      <description>Network: MULTI
 Time: 2026-12-25 21:35:44 UTC
-Magnitude: 3.9  Depth: 116.8 km
-Fault: 148km from Paranal (fault zone)</description>
+Magnitude: 4.0  Depth: 99.3 km
+Fault: 154km from Paranal (inter-fault)</description>
       <styleUrl>#isolated</styleUrl>
-      <Point><coordinates>-69.39,-25.91,0</coordinates></Point>
+      <Point><coordinates>-69.32,-25.92,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M3.2 — NEAR COAST OF ECUADOR</n>
+      <description>Network: USGS
+Time: 2026-12-25 21:40:49 UTC
+Magnitude: 3.2  Depth: 21.0 km
+Fault: 3km from COLONCHE_FAULT (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-79.95,-2.16,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M0.93 — 8 km E of Valle Vista, CA</n>
+      <description>Network: USGS
+Time: 2026-12-25 21:41:16 UTC
+Magnitude: 0.93  Depth: 23.41 km
+Fault: 7km from San Jacinto (Anza) rev (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-116.806,33.75233,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M3.6 — ANTOFAGASTA, CHILE</n>
+      <description>Network: EMSC
+Time: 2026-12-25 21:49:58 UTC
+Magnitude: 3.6  Depth: 97.6 km
+Fault: 83km from de Atacama segmento Salar del Carmen? (fault zone)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-69.23,-23.34,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.4 — CENTRAL TURKEY</n>
+      <description>Network: EMSC
+Time: 2026-12-25 21:51:13 UTC
+Magnitude: 1.4  Depth: 14.0 km
+Fault: 2km from Unknown (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>37.8472,38.1479,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M5.5 — 199 km N of Palu, Indonesia</n>
+      <description>Network: USGS
+Time: 2026-12-25 21:52:23 UTC
+Magnitude: 5.5  Depth: 35.0 km
+Fault: 60km from Unknown (fault zone)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>119.93,0.8933,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.78 — 9 km WSW of Manhattan Beach, CA</n>
+      <description>Network: EMSC
+Time: 2026-12-25 21:59:40 UTC
+Magnitude: 1.78  Depth: 10.77 km
+Fault: 1km from Compton (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-118.50683,33.868,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.96 — 1 km ENE of Jobos, Puerto Rico</n>
+      <description>Network: USGS
+Time: 2026-12-25 22:05:37 UTC
+Magnitude: 1.96  Depth: 16.04 km
+Fault: 20km from Unknown (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-66.15,17.959,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.8 — EASTERN TURKEY</n>
+      <description>Network: USGS
+Time: 2026-12-25 22:10:35 UTC
+Magnitude: 1.8  Depth: 7.1 km
+Fault: 6km from Unknown (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>43.7253,38.9763,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.5 — CENTRAL TURKEY</n>
+      <description>Network: USGS
+Time: 2026-12-25 22:13:26 UTC
+Magnitude: 1.5  Depth: 5.1 km
+Fault: 19km from Unknown (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>36.6391,37.8174,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M3.2 — BANGLADESH</n>
+      <description>Network: EMSC
+Time: 2026-12-25 22:17:24 UTC
+Magnitude: 3.2  Depth: 5.0 km
+Fault: 27km from Unknown (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>90.58,24.906,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.4 — EASTERN TURKEY</n>
+      <description>Network: EMSC
+Time: 2026-12-25 22:18:55 UTC
+Magnitude: 1.4  Depth: 12.6 km
+Fault: 2km from Unknown (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>38.8537,38.2746,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.1 — CENTRAL TURKEY</n>
+      <description>Network: MULTI
+Time: 2026-12-25 22:22:04 UTC
+Magnitude: 1.1  Depth: 7.0 km
+Fault: 22km from Unknown (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>34.6848,40.4072,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M3.2 — OFFSHORE COQUIMBO, CHILE</n>
+      <description>Network: EMSC
+Time: 2026-12-25 22:25:03 UTC
+Magnitude: 3.2  Depth: 26.2 km
+Fault: 66km from Unknown (fault zone)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-71.79,-31.62,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M3.8 — ANTOFAGASTA, CHILE</n>
+      <description>Network: EMSC
+Time: 2026-12-25 22:26:51 UTC
+Magnitude: 3.8  Depth: 86.2 km
+Fault: 96km from Paranal (fault zone)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-69.73,-25.55,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.37 — 16 km NW of Morongo Valley, CA</n>
+      <description>Network: EMSC
+Time: 2026-12-25 22:32:32 UTC
+Magnitude: 1.37  Depth: 4.16 km
+Fault: 10km from Pinto Mtn (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-116.68883,34.15983,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M4.4 — 280 km ESE of Attu Station, Alaska</n>
+      <description>Network: EMSC
+Time: 2026-12-25 22:33:18 UTC
+Magnitude: 4.4  Depth: 10.0 km
+Fault: 92km from Unknown (fault zone)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>176.8662,51.7232,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.7 — EASTERN TURKEY</n>
+      <description>Network: MULTI
+Time: 2026-12-25 22:41:26 UTC
+Magnitude: 2.7  Depth: 12.1 km
+Fault: 5km from Unknown (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>43.7133,38.9803,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.26 — 7 km WNW of Cobb, CA</n>
+      <description>Network: EMSC
+Time: 2026-12-25 22:45:04 UTC
+Magnitude: 1.26  Depth: 2.0199999809265 km
+Fault: 5km from Collayami 2011 CFM (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-122.80766296387,38.835998535156,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M0.9 — 61 km WNW of Tyonek, Alaska</n>
+      <description>Network: USGS
+Time: 2026-12-25 22:45:14 UTC
+Magnitude: 0.9  Depth: 23.7 km
+Fault: 16km from Unknown (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-152.21,61.248,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.1 — EASTERN TURKEY</n>
+      <description>Network: MULTI
+Time: 2026-12-25 22:46:34 UTC
+Magnitude: 1.1  Depth: 7.0 km
+Fault: 6km from Unknown (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>38.865,38.3272,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.8 — GREECE</n>
+      <description>Network: USGS
+Time: 2026-12-25 22:47:11 UTC
+Magnitude: 2.8  Depth: 17.2 km
+Fault: 0km from Unknown (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>20.1169,38.0685,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M0.92 — 14 km SSW of Searles Valley, CA</n>
+      <description>Network: EMSC
+Time: 2026-12-25 22:50:12 UTC
+Magnitude: 0.92  Depth: 4.5 km
+Fault: 15km from Garlock (Central) (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-117.44617,35.6445,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M3.2 — NORTH ISLAND OF NEW ZEALAND</n>
+      <description>Network: EMSC
+Time: 2026-12-25 22:52:29 UTC
+Magnitude: 3.2  Depth: 16.1 km
+Fault: 5km from Raurimu (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>175.3047,-39.2337,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.3 — 93 km WNW of Aleneva, Alaska</n>
+      <description>Network: USGS
+Time: 2026-12-25 22:53:28 UTC
+Magnitude: 1.3  Depth: 5.0 km
+Fault: 158km from Unknown (inter-fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-154.317,58.449,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M3.4 — NEAR COAST OF ECUADOR</n>
+      <description>Network: EMSC
+Time: 2026-12-25 22:55:17 UTC
+Magnitude: 3.4  Depth: 63.0 km
+Fault: 12km from BUGA_FAULT (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-79.74,0.71,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M3.9 — SICHUAN-CHONGQING BDR REG, CHINA</n>
+      <description>Network: USGS
+Time: 2026-12-25 22:55:45 UTC
+Magnitude: 3.9  Depth: 7.0 km
+Fault: 158km from Unknown (inter-fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>105.44,29.09,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M3.0 — IONIAN SEA</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:01:34 UTC
+Magnitude: 3.0  Depth: 5.5 km
+Fault: 9km from Unknown (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>20.4794,37.2244,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.03 — 15 km S of Volcano, Hawaii</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:03:02 UTC
+Magnitude: 2.03  Depth: -0.17000000178814 km
+Fault: 0km from Poliokeawe Pali section (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-155.21583557129,19.307666778564,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.1 — CENTRAL TURKEY</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:03:06 UTC
+Magnitude: 2.1  Depth: 7.3 km
+Fault: 5km from Unknown (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>35.4263,36.4372,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.6 — 40 km N of Petersville, Alaska</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:03:51 UTC
+Magnitude: 2.6  Depth: 98.5 km
+Fault: 35km from Tonzona-Muldrow section (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-150.791,62.858,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.0 — NEAR THE COAST OF WESTERN TURKEY</n>
+      <description>Network: MULTI
+Time: 2026-12-25 23:09:59 UTC
+Magnitude: 1.0  Depth: 7.0 km
+Fault: 8km from Unknown (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>26.4405,38.853,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.4 — EASTERN TURKEY</n>
+      <description>Network: USGS
+Time: 2026-12-25 23:14:00 UTC
+Magnitude: 1.4  Depth: 7.1 km
+Fault: 5km from Unknown (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>43.6882,39.0037,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M0.76 — 7 km NW of The Geysers, CA</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:15:41 UTC
+Magnitude: 0.76  Depth: 2.5699999332428 km
+Fault: 7km from Collayami 2011 CFM (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-122.82133483887,38.816833496094,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.3 — 45 km E of Yakutat, Alaska</n>
+      <description>Network: MULTI
+Time: 2026-12-25 23:15:44 UTC
+Magnitude: 2.3  Depth: 12.8 km
+Fault: 12km from Unknown (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-138.929,59.534,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M4.2 — SOUTH OF PANAMA</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:25:36 UTC
+Magnitude: 4.2  Depth: 22.0 km
+Fault: 11km from Middle America Trench megathrust (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-80.9517,6.8958,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.2 — EASTERN TURKEY</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:28:31 UTC
+Magnitude: 1.2  Depth: 6.1 km
+Fault: 8km from Unknown (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>43.6615,39.0682,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.04 — 13 km WNW of Calipatria, CA</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:30:46 UTC
+Magnitude: 1.04  Depth: 5.24 km
+Fault: 3km from Brawley (Seismic Zone) alt 1 (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-115.6425,33.167,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.81 — 5 km ESE of Yucca Valley, CA</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:31:32 UTC
+Magnitude: 1.81  Depth: 3.16 km
+Fault: 1km from Eureka Peak (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-116.37417,34.10267,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.0 — SPAIN</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:32:24 UTC
+Magnitude: 2.0  Depth: 6.8 km
+Fault: 14km from Unknown (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-4.0112,37.1304,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.3 — EASTERN TURKEY</n>
+      <description>Network: MULTI
+Time: 2026-12-25 23:32:56 UTC
+Magnitude: 2.3  Depth: 7.0 km
+Fault: 6km from Unknown (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>38.6017,38.19,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.3 — 72 km WNW of Karluk, Alaska</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:33:15 UTC
+Magnitude: 1.3  Depth: 93.0 km
+Fault: 165km from Unknown (inter-fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-155.59,57.807,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.8 — NEAR COAST OF NICARAGUA</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:33:25 UTC
+Magnitude: 2.8  Depth: 23.0 km
+Fault: 49km from Middle America Trench megathrust (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-87.011,11.281,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.0 — TURKEY-IRAN BORDER REGION</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:34:51 UTC
+Magnitude: 2.0  Depth: 11.7 km
+Fault: 5km from Unknown (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>44.0393,39.019,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.26 — 13 km WNW of Calipatria, CA</n>
+      <description>Network: USGS
+Time: 2026-12-25 23:36:34 UTC
+Magnitude: 2.26  Depth: 4.35 km
+Fault: 2km from Brawley (Seismic Zone) alt 1 (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-115.64733,33.16483,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.2 — EASTERN TURKEY</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:39:07 UTC
+Magnitude: 1.2  Depth: 14.7 km
+Fault: 13km from Unknown (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>38.643,38.2857,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.6 — 92 km WNW of Aleneva, Alaska</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:40:01 UTC
+Magnitude: 1.6  Depth: 7.9 km
+Fault: 158km from Unknown (inter-fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-154.271,58.471,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M3.1 — SAN JUAN, ARGENTINA</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:45:01 UTC
+Magnitude: 3.1  Depth: 106.0 km
+Fault: 53km from Falla Maradona-Acequion (fault zone)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-69.46,-31.6,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.6 — EASTERN TURKEY</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:51:25 UTC
+Magnitude: 1.6  Depth: 7.7 km
+Fault: 7km from Unknown (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>43.7518,38.9657,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M4.0 — OFFSHORE CHIAPAS, MEXICO</n>
+      <description>Network: USGS
+Time: 2026-12-25 23:51:40 UTC
+Magnitude: 4.0  Depth: 10.0 km
+Fault: 45km from Unknown (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-92.733,14.057,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.0 — 36 km N of Petersville, Alaska</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:52:12 UTC
+Magnitude: 2.0  Depth: 100.1 km
+Fault: 37km from Tonzona-Muldrow section (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-150.818,62.819,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.1 — CENTRAL TURKEY</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:54:33 UTC
+Magnitude: 1.1  Depth: 8.9 km
+Fault: 21km from Unknown (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>36.6139,37.7211,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.0 — 91 km NNW of Aleneva, Alaska</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:56:24 UTC
+Magnitude: 2.0  Depth: 18.6 km
+Fault: 148km from Unknown (fault zone)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-153.546,58.806,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.9 — ICELAND REGION</n>
+      <description>Network: EMSC
+Time: 2026-12-25 23:56:53 UTC
+Magnitude: 2.9  Depth: 0.0 km
+Fault: 17km from Unknown (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-18.611,66.73,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M0.49 — 6 km S of Cabazon, CA</n>
+      <description>Network: USGS
+Time: 2026-12-25 23:56:59 UTC
+Magnitude: 0.49  Depth: 13.55 km
+Fault: 8km from San Andreas (San Gorgonio Pass-Garnet HIll) (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-116.78083,33.86117,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.5 — EASTERN TURKEY</n>
+      <description>Network: EMSC
+Time: 2026-12-26 00:10:57 UTC
+Magnitude: 1.5  Depth: 7.0 km
+Fault: 6km from Unknown (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>43.7322,38.9767,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.7 — OFFSHORE VALPARAISO, CHILE</n>
+      <description>Network: EMSC
+Time: 2026-12-26 00:16:47 UTC
+Magnitude: 2.7  Depth: 32.1 km
+Fault: 78km from Unknown (fault zone)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-71.64,-32.24,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.0 — SPAIN</n>
+      <description>Network: EMSC
+Time: 2026-12-26 00:26:45 UTC
+Magnitude: 2.0  Depth: 0.0 km
+Fault: 25km from Unknown (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-2.3423,38.2349,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.79 — 22 km W of Volcano, Hawaii</n>
+      <description>Network: EMSC
+Time: 2026-12-26 00:31:52 UTC
+Magnitude: 1.79  Depth: -0.25 km
+Fault: 7km from Unknown (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-155.44900512695,19.466333389282,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M3.1 — WESTERN HONSHU, JAPAN</n>
+      <description>Network: MULTI
+Time: 2026-12-26 00:32:30 UTC
+Magnitude: 3.1  Depth: 10.0 km
+Fault: 1km from Tokusa-Jifuku (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>131.5,34.2,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.2 — 28 km SE of Chickaloon, Alaska</n>
+      <description>Network: USGS
+Time: 2026-12-26 00:32:55 UTC
+Magnitude: 1.2  Depth: 6.3 km
+Fault: 27km from East section (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-148.11,61.607,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.0 — SOUTHERN CALIFORNIA</n>
+      <description>Network: USGS
+Time: 2026-12-26 00:37:16 UTC
+Magnitude: 2.0  Depth: 2.4 km
+Fault: 2km from Brawley (Seismic Zone) alt 1 (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-115.648,33.1687,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.03 — 4 km NNE of Aguanga, CA</n>
+      <description>Network: EMSC
+Time: 2026-12-26 00:39:47 UTC
+Magnitude: 1.03  Depth: 11.09 km
+Fault: 11km from Earthquake Valley (No  Extension) (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-116.84967,33.478,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.7 — SPAIN</n>
+      <description>Network: USGS
+Time: 2026-12-26 00:40:26 UTC
+Magnitude: 1.7  Depth: 15.0 km
+Fault: 26km from Unknown (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-0.8009,38.5237,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.6 — ATACAMA, CHILE</n>
+      <description>Network: EMSC
+Time: 2026-12-26 00:45:51 UTC
+Magnitude: 2.6  Depth: 97.5 km
+Fault: 204km from Unknown (inter-fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-69.94,-28.21,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M0.86 — 4 km S of Idyllwild, CA</n>
+      <description>Network: EMSC
+Time: 2026-12-26 00:58:30 UTC
+Magnitude: 0.86  Depth: 17.11 km
+Fault: 7km from San Jacinto (Anza) rev (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-116.72433,33.70083,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M3.4 — ANTOFAGASTA, CHILE</n>
+      <description>Network: USGS
+Time: 2026-12-26 00:59:43 UTC
+Magnitude: 3.4  Depth: 233.2 km
+Fault: 213km from Grupo de fallas Medeiros (inter-fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-67.38,-23.99,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.0 — EASTERN TURKEY</n>
+      <description>Network: EMSC
+Time: 2026-12-26 01:05:31 UTC
+Magnitude: 2.0  Depth: 13.8 km
+Fault: 4km from Unknown (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>43.6843,38.9943,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.4 — NORTHERN ITALY</n>
+      <description>Network: EMSC
+Time: 2026-12-26 01:19:06 UTC
+Magnitude: 1.4  Depth: 9.0 km
+Fault: 42km from Unknown (near fault)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>7.4469,45.8089,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M2.7 — NEAR COAST OF NICARAGUA</n>
+      <description>Network: MULTI
+Time: 2026-12-26 01:23:29 UTC
+Magnitude: 2.7  Depth: 25.0 km
+Fault: 81km from Ometepe Fault (fault zone)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-86.66,11.451,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M3.1 — HIMACHAL PRADESH, INDIA</n>
+      <description>Network: EMSC
+Time: 2026-12-26 01:30:31 UTC
+Magnitude: 3.1  Depth: 10.0 km
+Fault: 51km from Unknown (fault zone)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>76.2723,32.309,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M0.29 — 3 km NNW of The Geysers, CA</n>
+      <description>Network: USGS
+Time: 2026-12-26 01:31:33 UTC
+Magnitude: 0.29  Depth: 1.6799999475479 km
+Fault: 5km from Collayami 2011 CFM (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-122.77149963379,38.80033493042,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.05 — 25 km NW of Parkfield, CA</n>
+      <description>Network: USGS
+Time: 2026-12-26 01:34:26 UTC
+Magnitude: 1.05  Depth: 5.4299998283386 km
+Fault: 0km from San Andreas (Creeping Section) 2011 CFM (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-120.62083435059,36.0625,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M3.1 — OFFSHORE EL SALVADOR</n>
+      <description>Network: EMSC
+Time: 2026-12-26 01:38:48 UTC
+Magnitude: 3.1  Depth: 29.0 km
+Fault: 75km from Cosiguina Fault (fault zone)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-88.189,12.577,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.1 — SWITZERLAND</n>
+      <description>Network: EMSC
+Time: 2026-12-26 01:39:03 UTC
+Magnitude: 1.1  Depth: 4.5 km
+Fault: 9km from Unknown (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>7.3365,46.3194,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <n>M1.36 — 15 km ENE of Borrego Springs, CA</n>
+      <description>Network: EMSC
+Time: 2026-12-26 01:41:22 UTC
+Magnitude: 1.36  Depth: 10.29 km
+Fault: 3km from San Jacinto (Clark) rev (ON FAULT)</description>
+      <styleUrl>#isolated</styleUrl>
+      <Point><coordinates>-116.22117,33.2895,0</coordinates></Point>
     </Placemark>
   </Folder>
 </Document>
